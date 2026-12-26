@@ -249,7 +249,9 @@ public class ApiOrthanc {
                                 "\"Replace\": {" +
                                     "\"AccessionNumber\": \""+accessionBaru+"\"" +
                                 "}," +
-                                "\"KeepSource\": false"+
+                                "\"Keep\": [\"StudyInstanceUID\",\"SeriesInstanceUID\"]," +
+                                "\"KeepSource\": false," +
+                                "\"Force\": true"+
                             "}";
             System.out.println("Request JSON : " + requestJson);
             requestEntity = new HttpEntity(requestJson, headers);

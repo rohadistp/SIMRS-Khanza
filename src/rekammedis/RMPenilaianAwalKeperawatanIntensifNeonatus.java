@@ -2229,7 +2229,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel106.setText("Cara Masuk :");
         jLabel106.setName("jLabel106"); // NOI18N
         FormInput.add(jLabel106);
-        jLabel106.setBounds(626, 70, 64, 23);
+        jLabel106.setBounds(636, 70, 74, 23);
 
         CaraMasuk.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Inkubator Transport", "Baby Box", "Digendong", "Lainnya" }));
         CaraMasuk.setName("CaraMasuk"); // NOI18N
@@ -2239,7 +2239,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(CaraMasuk);
-        CaraMasuk.setBounds(694, 70, 160, 23);
+        CaraMasuk.setBounds(714, 70, 140, 23);
 
         jLabel108.setText("Diperoleh Dari :");
         jLabel108.setName("jLabel108"); // NOI18N
@@ -2254,7 +2254,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Informasi);
-        Informasi.setBounds(304, 70, 165, 23);
+        Informasi.setBounds(304, 70, 190, 23);
 
         KetInformasi.setFocusTraversalPolicyProvider(true);
         KetInformasi.setName("KetInformasi"); // NOI18N
@@ -2264,7 +2264,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetInformasi);
-        KetInformasi.setBounds(472, 70, 150, 23);
+        KetInformasi.setBounds(497, 70, 115, 23);
 
         jLabel111.setText(":");
         jLabel111.setName("jLabel111"); // NOI18N
@@ -2275,7 +2275,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel112.setText("Diagnosis Medis");
         jLabel112.setName("jLabel112"); // NOI18N
         FormInput.add(jLabel112);
-        jLabel112.setBounds(44, 150, 79, 23);
+        jLabel112.setBounds(44, 150, 94, 23);
 
         DiagnosisMedis.setFocusTraversalPolicyProvider(true);
         DiagnosisMedis.setName("DiagnosisMedis"); // NOI18N
@@ -2296,7 +2296,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel114.setText("Alasan Masuk NICU");
         jLabel114.setName("jLabel114"); // NOI18N
         FormInput.add(jLabel114);
-        jLabel114.setBounds(44, 180, 97, 23);
+        jLabel114.setBounds(44, 180, 111, 23);
 
         AlasanMasuk.setFocusTraversalPolicyProvider(true);
         AlasanMasuk.setName("AlasanMasuk"); // NOI18N
@@ -2317,7 +2317,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel116.setText("Riwayat Alergi");
         jLabel116.setName("jLabel116"); // NOI18N
         FormInput.add(jLabel116);
-        jLabel116.setBounds(44, 210, 71, 23);
+        jLabel116.setBounds(44, 210, 85, 23);
 
         Alergi.setFocusTraversalPolicyProvider(true);
         Alergi.setName("Alergi"); // NOI18N
@@ -2351,7 +2351,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel119.setText("G");
         jLabel119.setName("jLabel119"); // NOI18N
         FormInput.add(jLabel119);
-        jLabel119.setBounds(44, 260, 9, 23);
+        jLabel119.setBounds(44, 260, 23, 23);
 
         Gravida.setFocusTraversalPolicyProvider(true);
         Gravida.setName("Gravida"); // NOI18N
@@ -2366,7 +2366,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel120.setText("P :");
         jLabel120.setName("jLabel120"); // NOI18N
         FormInput.add(jLabel120);
-        jLabel120.setBounds(97, 260, 21, 23);
+        jLabel120.setBounds(99, 260, 17, 23);
 
         Partus.setFocusTraversalPolicyProvider(true);
         Partus.setName("Partus"); // NOI18N
@@ -2376,12 +2376,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Partus);
-        Partus.setBounds(122, 260, 30, 23);
+        Partus.setBounds(120, 260, 30, 23);
 
         jLabel121.setText("A :");
         jLabel121.setName("jLabel121"); // NOI18N
         FormInput.add(jLabel121);
-        jLabel121.setBounds(156, 260, 22, 23);
+        jLabel121.setBounds(156, 260, 18, 23);
 
         Abortus.setFocusTraversalPolicyProvider(true);
         Abortus.setName("Abortus"); // NOI18N
@@ -2391,12 +2391,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Abortus);
-        Abortus.setBounds(182, 260, 30, 23);
+        Abortus.setBounds(178, 260, 30, 23);
 
         jLabel122.setText("Usia Kehamilan :");
         jLabel122.setName("jLabel122"); // NOI18N
         FormInput.add(jLabel122);
-        jLabel122.setBounds(216, 260, 90, 23);
+        jLabel122.setBounds(238, 260, 92, 23);
 
         UsiaKehamilan.setFocusTraversalPolicyProvider(true);
         UsiaKehamilan.setName("UsiaKehamilan"); // NOI18N
@@ -2406,18 +2406,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(UsiaKehamilan);
-        UsiaKehamilan.setBounds(310, 260, 30, 23);
+        UsiaKehamilan.setBounds(334, 260, 30, 23);
 
         jLabel123.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel123.setText("Minggu");
         jLabel123.setName("jLabel123"); // NOI18N
         FormInput.add(jLabel123);
-        jLabel123.setBounds(344, 260, 41, 23);
+        jLabel123.setBounds(366, 260, 39, 23);
 
         jLabel124.setText("ANC :");
         jLabel124.setName("jLabel124"); // NOI18N
         FormInput.add(jLabel124);
-        jLabel124.setBounds(389, 260, 36, 23);
+        jLabel124.setBounds(435, 260, 38, 23);
 
         ANC.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Teratur", "Tidak Teratur", "Tidak Pernah" }));
         ANC.setName("ANC"); // NOI18N
@@ -2427,12 +2427,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ANC);
-        ANC.setBounds(429, 260, 100, 23);
+        ANC.setBounds(477, 260, 105, 23);
 
         jLabel125.setText("Tempat :");
         jLabel125.setName("jLabel125"); // NOI18N
         FormInput.add(jLabel125);
-        jLabel125.setBounds(533, 260, 52, 23);
+        jLabel125.setBounds(612, 260, 54, 23);
 
         TempatANC.setFocusTraversalPolicyProvider(true);
         TempatANC.setName("TempatANC"); // NOI18N
@@ -2442,7 +2442,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(TempatANC);
-        TempatANC.setBounds(589, 260, 265, 23);
+        TempatANC.setBounds(670, 260, 184, 23);
 
         jLabel126.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel126.setText("Penyakit Ibu Selama Hamil :");
@@ -2454,7 +2454,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel127.setText("DM/DM Gestasional");
         jLabel127.setName("jLabel127"); // NOI18N
         FormInput.add(jLabel127);
-        jLabel127.setBounds(99, 310, 97, 23);
+        jLabel127.setBounds(99, 310, 111, 23);
 
         PenyakitIbuDiabetes.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuDiabetes.setName("PenyakitIbuDiabetes"); // NOI18N
@@ -2469,7 +2469,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel128.setText("Hipertensi/Preeklamsia :");
         jLabel128.setName("jLabel128"); // NOI18N
         FormInput.add(jLabel128);
-        jLabel128.setBounds(280, 310, 167, 23);
+        jLabel128.setBounds(312, 310, 128, 23);
 
         PenyakitIbuHipertensi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuHipertensi.setName("PenyakitIbuHipertensi"); // NOI18N
@@ -2479,12 +2479,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuHipertensi);
-        PenyakitIbuHipertensi.setBounds(451, 310, 70, 23);
+        PenyakitIbuHipertensi.setBounds(444, 310, 70, 23);
 
         jLabel129.setText("Jantung :");
         jLabel129.setName("jLabel129"); // NOI18N
         FormInput.add(jLabel129);
-        jLabel129.setBounds(525, 310, 95, 23);
+        jLabel129.setBounds(550, 310, 56, 23);
 
         PenyakitIbuJantung.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuJantung.setName("PenyakitIbuJantung"); // NOI18N
@@ -2494,12 +2494,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuJantung);
-        PenyakitIbuJantung.setBounds(624, 310, 70, 23);
+        PenyakitIbuJantung.setBounds(610, 310, 70, 23);
 
         jLabel130.setText("Asma :");
         jLabel130.setName("jLabel130"); // NOI18N
         FormInput.add(jLabel130);
-        jLabel130.setBounds(698, 310, 82, 23);
+        jLabel130.setBounds(716, 310, 44, 23);
 
         PenyakitIbuAsma.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuAsma.setName("PenyakitIbuAsma"); // NOI18N
@@ -2509,13 +2509,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuAsma);
-        PenyakitIbuAsma.setBounds(784, 310, 70, 23);
+        PenyakitIbuAsma.setBounds(764, 310, 70, 23);
 
         jLabel131.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel131.setText("TBC");
         jLabel131.setName("jLabel131"); // NOI18N
         FormInput.add(jLabel131);
-        jLabel131.setBounds(99, 340, 22, 23);
+        jLabel131.setBounds(99, 340, 36, 23);
 
         PenyakitIbuTBC.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuTBC.setName("PenyakitIbuTBC"); // NOI18N
@@ -2530,7 +2530,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel132.setText("Hepatitis B :");
         jLabel132.setName("jLabel132"); // NOI18N
         FormInput.add(jLabel132);
-        jLabel132.setBounds(205, 340, 266, 23);
+        jLabel132.setBounds(237, 340, 70, 23);
 
         PenyakitIbuHepatitisB.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuHepatitisB.setName("PenyakitIbuHepatitisB"); // NOI18N
@@ -2540,12 +2540,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuHepatitisB);
-        PenyakitIbuHepatitisB.setBounds(475, 340, 70, 23);
+        PenyakitIbuHepatitisB.setBounds(311, 340, 70, 23);
 
         jLabel133.setText("HIV :");
         jLabel133.setName("jLabel133"); // NOI18N
         FormInput.add(jLabel133);
-        jLabel133.setBounds(549, 340, 231, 23);
+        jLabel133.setBounds(417, 340, 35, 23);
 
         PenyakitIbuHIV.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuHIV.setName("PenyakitIbuHIV"); // NOI18N
@@ -2555,13 +2555,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuHIV);
-        PenyakitIbuHIV.setBounds(784, 340, 70, 23);
+        PenyakitIbuHIV.setBounds(456, 340, 70, 23);
 
         jLabel134.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel134.setText("Sifilis");
         jLabel134.setName("jLabel134"); // NOI18N
         FormInput.add(jLabel134);
-        jLabel134.setBounds(99, 370, 27, 23);
+        jLabel134.setBounds(99, 370, 41, 23);
 
         PenyakitIbuSifilis.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuSifilis.setName("PenyakitIbuSifilis"); // NOI18N
@@ -2576,7 +2576,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel135.setText("Infeksi Saluran Kemih :");
         jLabel135.setName("jLabel135"); // NOI18N
         FormInput.add(jLabel135);
-        jLabel135.setBounds(210, 370, 121, 23);
+        jLabel135.setBounds(236, 370, 123, 23);
 
         PenyakitIbuISK.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         PenyakitIbuISK.setName("PenyakitIbuISK"); // NOI18N
@@ -2586,12 +2586,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuISK);
-        PenyakitIbuISK.setBounds(335, 370, 70, 23);
+        PenyakitIbuISK.setBounds(363, 370, 70, 23);
 
         jLabel136.setText("Lain-lain :");
         jLabel136.setName("jLabel136"); // NOI18N
         FormInput.add(jLabel136);
-        jLabel136.setBounds(409, 370, 56, 23);
+        jLabel136.setBounds(463, 370, 58, 23);
 
         PenyakitIbuLainnya.setFocusTraversalPolicyProvider(true);
         PenyakitIbuLainnya.setName("PenyakitIbuLainnya"); // NOI18N
@@ -2601,7 +2601,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PenyakitIbuLainnya);
-        PenyakitIbuLainnya.setBounds(469, 370, 385, 23);
+        PenyakitIbuLainnya.setBounds(525, 370, 329, 23);
 
         jLabel137.setText(":");
         jLabel137.setName("jLabel137"); // NOI18N
@@ -2612,7 +2612,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel138.setText("Obat Selama Hamil");
         jLabel138.setName("jLabel138"); // NOI18N
         FormInput.add(jLabel138);
-        jLabel138.setBounds(44, 400, 95, 23);
+        jLabel138.setBounds(44, 400, 109, 23);
 
         ObatSelamaHamil.setFocusTraversalPolicyProvider(true);
         ObatSelamaHamil.setName("ObatSelamaHamil"); // NOI18N
@@ -2633,7 +2633,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel140.setText("Steroid Antenatal");
         jLabel140.setName("jLabel140"); // NOI18N
         FormInput.add(jLabel140);
-        jLabel140.setBounds(44, 430, 86, 23);
+        jLabel140.setBounds(44, 430, 100, 23);
 
         SteroidAntenatal.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya, Lengkap", "Ya, Tidak Lengkap" }));
         SteroidAntenatal.setName("SteroidAntenatal"); // NOI18N
@@ -2643,12 +2643,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SteroidAntenatal);
-        SteroidAntenatal.setBounds(140, 430, 120, 23);
+        SteroidAntenatal.setBounds(140, 430, 130, 23);
 
         jLabel141.setText("MgSO4 :");
         jLabel141.setName("jLabel141"); // NOI18N
         FormInput.add(jLabel141);
-        jLabel141.setBounds(264, 430, 50, 23);
+        jLabel141.setBounds(306, 430, 52, 23);
 
         MgSO4.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MgSO4.setName("MgSO4"); // NOI18N
@@ -2658,12 +2658,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MgSO4);
-        MgSO4.setBounds(318, 430, 70, 23);
+        MgSO4.setBounds(362, 430, 70, 23);
 
         jLabel142.setText("Gol. Darah Ibu :");
         jLabel142.setName("jLabel142"); // NOI18N
         FormInput.add(jLabel142);
-        jLabel142.setBounds(392, 430, 87, 23);
+        jLabel142.setBounds(468, 430, 89, 23);
 
         GolDarahIbu.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "A +", "A -", "B +", "B -", "AB +", "AB -", "O +", "O -", "-" }));
         GolDarahIbu.setName("GolDarahIbu"); // NOI18N
@@ -2673,7 +2673,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(GolDarahIbu);
-        GolDarahIbu.setBounds(483, 430, 60, 23);
+        GolDarahIbu.setBounds(561, 430, 70, 23);
 
         jLabel143.setText(":");
         jLabel143.setName("jLabel143"); // NOI18N
@@ -2684,7 +2684,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel144.setText("Kebiasaan Ibu Merokok");
         jLabel144.setName("jLabel144"); // NOI18N
         FormInput.add(jLabel144);
-        jLabel144.setBounds(44, 460, 116, 23);
+        jLabel144.setBounds(44, 460, 130, 23);
 
         KebiasaanIbuMerokok.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         KebiasaanIbuMerokok.setName("KebiasaanIbuMerokok"); // NOI18N
@@ -2699,7 +2699,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel145.setText("Alkohol :");
         jLabel145.setName("jLabel145"); // NOI18N
         FormInput.add(jLabel145);
-        jLabel145.setBounds(244, 460, 51, 23);
+        jLabel145.setBounds(276, 460, 53, 23);
 
         KebiasaanIbuAlkohol.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         KebiasaanIbuAlkohol.setName("KebiasaanIbuAlkohol"); // NOI18N
@@ -2709,12 +2709,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KebiasaanIbuAlkohol);
-        KebiasaanIbuAlkohol.setBounds(299, 460, 70, 23);
+        KebiasaanIbuAlkohol.setBounds(333, 460, 70, 23);
 
         jLabel146.setText("Narkoba :");
         jLabel146.setName("jLabel146"); // NOI18N
         FormInput.add(jLabel146);
-        jLabel146.setBounds(373, 460, 56, 23);
+        jLabel146.setBounds(439, 460, 58, 23);
 
         KebiasaanIbuNarkoba.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         KebiasaanIbuNarkoba.setName("KebiasaanIbuNarkoba"); // NOI18N
@@ -2724,7 +2724,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KebiasaanIbuNarkoba);
-        KebiasaanIbuNarkoba.setBounds(433, 460, 70, 23);
+        KebiasaanIbuNarkoba.setBounds(501, 460, 70, 23);
 
         jSeparator3.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator3.setForeground(new java.awt.Color(239, 244, 234));
@@ -2748,7 +2748,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel149.setText("Jam Lahir");
         jLabel149.setName("jLabel149"); // NOI18N
         FormInput.add(jLabel149);
-        jLabel149.setBounds(44, 510, 49, 23);
+        jLabel149.setBounds(44, 510, 63, 23);
 
         JamLahir.setFocusTraversalPolicyProvider(true);
         JamLahir.setName("JamLahir"); // NOI18N
@@ -2763,7 +2763,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel150.setText("Tempat Lahir :");
         jLabel150.setName("jLabel150"); // NOI18N
         FormInput.add(jLabel150);
-        jLabel150.setBounds(157, 510, 80, 23);
+        jLabel150.setBounds(189, 510, 82, 23);
 
         TempatLahir.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "RS Ini", "RS/Klinik Lain", "Bidan/Puskesmas", "Rumah" }));
         TempatLahir.setName("TempatLahir"); // NOI18N
@@ -2773,12 +2773,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(TempatLahir);
-        TempatLahir.setBounds(241, 510, 120, 23);
+        TempatLahir.setBounds(275, 510, 125, 23);
 
         jLabel151.setText("Kelahiran :");
         jLabel151.setName("jLabel151"); // NOI18N
         FormInput.add(jLabel151);
-        jLabel151.setBounds(365, 510, 60, 23);
+        jLabel151.setBounds(436, 510, 62, 23);
 
         Kelahiran.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tunggal", "Gemelli" }));
         Kelahiran.setName("Kelahiran"); // NOI18N
@@ -2788,12 +2788,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Kelahiran);
-        Kelahiran.setBounds(429, 510, 80, 23);
+        Kelahiran.setBounds(502, 510, 80, 23);
 
         jLabel152.setText("Presentasi :");
         jLabel152.setName("jLabel152"); // NOI18N
         FormInput.add(jLabel152);
-        jLabel152.setBounds(513, 510, 65, 23);
+        jLabel152.setBounds(618, 510, 67, 23);
 
         Presentasi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Kepala", "Bokong/Sungsang", "Lintang" }));
         Presentasi.setName("Presentasi"); // NOI18N
@@ -2803,7 +2803,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Presentasi);
-        Presentasi.setBounds(582, 510, 272, 23);
+        Presentasi.setBounds(689, 510, 130, 23);
 
         jLabel153.setText(":");
         jLabel153.setName("jLabel153"); // NOI18N
@@ -2814,7 +2814,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel154.setText("Cara Persalinan");
         jLabel154.setName("jLabel154"); // NOI18N
         FormInput.add(jLabel154);
-        jLabel154.setBounds(44, 540, 77, 23);
+        jLabel154.setBounds(44, 540, 91, 23);
 
         CaraPersalinan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Spontan", "Sectio Caesarea", "Vakum", "Forsep", "Lainnya" }));
         CaraPersalinan.setName("CaraPersalinan"); // NOI18N
@@ -2829,7 +2829,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel155.setText("Indikasi :");
         jLabel155.setName("jLabel155"); // NOI18N
         FormInput.add(jLabel155);
-        jLabel155.setBounds(255, 540, 53, 23);
+        jLabel155.setBounds(281, 540, 55, 23);
 
         IndikasiPersalinan.setFocusTraversalPolicyProvider(true);
         IndikasiPersalinan.setName("IndikasiPersalinan"); // NOI18N
@@ -2839,7 +2839,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(IndikasiPersalinan);
-        IndikasiPersalinan.setBounds(312, 540, 542, 23);
+        IndikasiPersalinan.setBounds(340, 540, 514, 23);
 
         jLabel156.setText(":");
         jLabel156.setName("jLabel156"); // NOI18N
@@ -2850,7 +2850,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel157.setText("Air Ketuban");
         jLabel157.setName("jLabel157"); // NOI18N
         FormInput.add(jLabel157);
-        jLabel157.setBounds(44, 570, 59, 23);
+        jLabel157.setBounds(44, 570, 73, 23);
 
         AirKetuban.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Jernih", "Hijau/Mekonium", "Keruh/Berbau", "Darah" }));
         AirKetuban.setName("AirKetuban"); // NOI18N
@@ -2865,7 +2865,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel158.setText("KPD :");
         jLabel158.setName("jLabel158"); // NOI18N
         FormInput.add(jLabel158);
-        jLabel158.setBounds(237, 570, 35, 23);
+        jLabel158.setBounds(269, 570, 37, 23);
 
         KPD.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "< 12 Jam", "12 - 18 Jam", "> 18 Jam" }));
         KPD.setName("KPD"); // NOI18N
@@ -2875,12 +2875,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KPD);
-        KPD.setBounds(276, 570, 100, 23);
+        KPD.setBounds(310, 570, 100, 23);
 
         jLabel159.setText("Tali Pusat :");
         jLabel159.setName("jLabel159"); // NOI18N
         FormInput.add(jLabel159);
-        jLabel159.setBounds(380, 570, 63, 23);
+        jLabel159.setBounds(446, 570, 65, 23);
 
         TaliPusatLahir.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Segar", "Layu", "Simpul", "Lilitan" }));
         TaliPusatLahir.setName("TaliPusatLahir"); // NOI18N
@@ -2890,7 +2890,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(TaliPusatLahir);
-        TaliPusatLahir.setBounds(447, 570, 407, 23);
+        TaliPusatLahir.setBounds(515, 570, 75, 23);
 
         jLabel160.setText(":");
         jLabel160.setName("jLabel160"); // NOI18N
@@ -2901,7 +2901,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel161.setText("APGAR Menit 1");
         jLabel161.setName("jLabel161"); // NOI18N
         FormInput.add(jLabel161);
-        jLabel161.setBounds(44, 600, 75, 23);
+        jLabel161.setBounds(44, 600, 89, 23);
 
         Apgar1.setFocusTraversalPolicyProvider(true);
         Apgar1.setName("Apgar1"); // NOI18N
@@ -2916,7 +2916,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel162.setText("Menit 5 :");
         jLabel162.setName("jLabel162"); // NOI18N
         FormInput.add(jLabel162);
-        jLabel162.setBounds(163, 600, 51, 23);
+        jLabel162.setBounds(195, 600, 53, 23);
 
         Apgar5.setFocusTraversalPolicyProvider(true);
         Apgar5.setName("Apgar5"); // NOI18N
@@ -2926,12 +2926,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Apgar5);
-        Apgar5.setBounds(218, 600, 30, 23);
+        Apgar5.setBounds(252, 600, 30, 23);
 
         jLabel163.setText("Menit 10 :");
         jLabel163.setName("jLabel163"); // NOI18N
         FormInput.add(jLabel163);
-        jLabel163.setBounds(252, 600, 57, 23);
+        jLabel163.setBounds(318, 600, 59, 23);
 
         Apgar10.setFocusTraversalPolicyProvider(true);
         Apgar10.setName("Apgar10"); // NOI18N
@@ -2941,7 +2941,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Apgar10);
-        Apgar10.setBounds(313, 600, 30, 23);
+        Apgar10.setBounds(381, 600, 30, 23);
 
         jLabel164.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel164.setText("Resusitasi Saat Lahir :");
@@ -2953,7 +2953,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel165.setText("Langkah Awal");
         jLabel165.setName("jLabel165"); // NOI18N
         FormInput.add(jLabel165);
-        jLabel165.setBounds(99, 650, 69, 23);
+        jLabel165.setBounds(99, 650, 83, 23);
 
         ResusitasiLangkahAwal.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         ResusitasiLangkahAwal.setName("ResusitasiLangkahAwal"); // NOI18N
@@ -2968,7 +2968,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel166.setText("VTP :");
         jLabel166.setName("jLabel166"); // NOI18N
         FormInput.add(jLabel166);
-        jLabel166.setBounds(252, 650, 184, 23);
+        jLabel166.setBounds(284, 650, 36, 23);
 
         ResusitasiVTP.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         ResusitasiVTP.setName("ResusitasiVTP"); // NOI18N
@@ -2978,12 +2978,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ResusitasiVTP);
-        ResusitasiVTP.setBounds(440, 650, 70, 23);
+        ResusitasiVTP.setBounds(324, 650, 70, 23);
 
         jLabel167.setText("CPAP Kamar Bersalin :");
         jLabel167.setName("jLabel167"); // NOI18N
         FormInput.add(jLabel167);
-        jLabel167.setBounds(514, 650, 266, 23);
+        jLabel167.setBounds(430, 650, 119, 23);
 
         ResusitasiCPAP.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         ResusitasiCPAP.setName("ResusitasiCPAP"); // NOI18N
@@ -2993,13 +2993,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ResusitasiCPAP);
-        ResusitasiCPAP.setBounds(784, 650, 70, 23);
+        ResusitasiCPAP.setBounds(553, 650, 70, 23);
 
         jLabel168.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel168.setText("Intubasi");
         jLabel168.setName("jLabel168"); // NOI18N
         FormInput.add(jLabel168);
-        jLabel168.setBounds(99, 680, 41, 23);
+        jLabel168.setBounds(99, 680, 55, 23);
 
         ResusitasiIntubasi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         ResusitasiIntubasi.setName("ResusitasiIntubasi"); // NOI18N
@@ -3014,7 +3014,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel169.setText("Kompresi Dada :");
         jLabel169.setName("jLabel169"); // NOI18N
         FormInput.add(jLabel169);
-        jLabel169.setBounds(224, 680, 240, 23);
+        jLabel169.setBounds(256, 680, 91, 23);
 
         ResusitasiKompresi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         ResusitasiKompresi.setName("ResusitasiKompresi"); // NOI18N
@@ -3024,12 +3024,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ResusitasiKompresi);
-        ResusitasiKompresi.setBounds(468, 680, 70, 23);
+        ResusitasiKompresi.setBounds(351, 680, 70, 23);
 
         jLabel170.setText("Obat/Adrenalin :");
         jLabel170.setName("jLabel170"); // NOI18N
         FormInput.add(jLabel170);
-        jLabel170.setBounds(542, 680, 238, 23);
+        jLabel170.setBounds(457, 680, 90, 23);
 
         ResusitasiObat.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         ResusitasiObat.setName("ResusitasiObat"); // NOI18N
@@ -3039,7 +3039,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ResusitasiObat);
-        ResusitasiObat.setBounds(784, 680, 70, 23);
+        ResusitasiObat.setBounds(551, 680, 70, 23);
 
         jSeparator4.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator4.setForeground(new java.awt.Color(239, 244, 234));
@@ -3064,7 +3064,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel173.setText("Ibu Demam >= 38 °C");
         jLabel173.setName("jLabel173"); // NOI18N
         FormInput.add(jLabel173);
-        jLabel173.setBounds(99, 750, 109, 23);
+        jLabel173.setBounds(99, 750, 124, 23);
 
         MayorIbuDemam.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MayorIbuDemam.setName("MayorIbuDemam"); // NOI18N
@@ -3084,7 +3084,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel174.setText("KPD > 24 Jam :");
         jLabel174.setName("jLabel174"); // NOI18N
         FormInput.add(jLabel174);
-        jLabel174.setBounds(292, 750, 187, 23);
+        jLabel174.setBounds(324, 750, 87, 23);
 
         MayorKPD24.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MayorKPD24.setName("MayorKPD24"); // NOI18N
@@ -3099,12 +3099,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MayorKPD24);
-        MayorKPD24.setBounds(483, 750, 70, 23);
+        MayorKPD24.setBounds(415, 750, 70, 23);
 
         jLabel175.setText("Ketuban Hijau/Berbau :");
         jLabel175.setName("jLabel175"); // NOI18N
         FormInput.add(jLabel175);
-        jLabel175.setBounds(557, 750, 223, 23);
+        jLabel175.setBounds(521, 750, 124, 23);
 
         MayorKetubanHijau.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MayorKetubanHijau.setName("MayorKetubanHijau"); // NOI18N
@@ -3119,13 +3119,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MayorKetubanHijau);
-        MayorKetubanHijau.setBounds(784, 750, 70, 23);
+        MayorKetubanHijau.setBounds(649, 750, 70, 23);
 
         jLabel176.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel176.setText("Korioamnionitis");
         jLabel176.setName("jLabel176"); // NOI18N
         FormInput.add(jLabel176);
-        jLabel176.setBounds(99, 780, 76, 23);
+        jLabel176.setBounds(99, 780, 90, 23);
 
         MayorKorioamnionitis.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MayorKorioamnionitis.setName("MayorKorioamnionitis"); // NOI18N
@@ -3145,7 +3145,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel177.setText("Fetal Distress (DJJ > 160 x/mnt) :");
         jLabel177.setName("jLabel177"); // NOI18N
         FormInput.add(jLabel177);
-        jLabel177.setBounds(259, 780, 521, 23);
+        jLabel177.setBounds(291, 780, 176, 23);
 
         MayorFetalDistress.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MayorFetalDistress.setName("MayorFetalDistress"); // NOI18N
@@ -3160,7 +3160,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MayorFetalDistress);
-        MayorFetalDistress.setBounds(784, 780, 70, 23);
+        MayorFetalDistress.setBounds(471, 780, 70, 23);
 
         jLabel178.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel178.setText("Faktor Risiko Minor :");
@@ -3172,7 +3172,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel179.setText("KPD > 12 Jam");
         jLabel179.setName("jLabel179"); // NOI18N
         FormInput.add(jLabel179);
-        jLabel179.setBounds(99, 830, 72, 23);
+        jLabel179.setBounds(99, 830, 86, 23);
 
         MinorKPD12.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorKPD12.setName("MinorKPD12"); // NOI18N
@@ -3192,7 +3192,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel180.setText("Asfiksia (APGAR 1 < 5) :");
         jLabel180.setName("jLabel180"); // NOI18N
         FormInput.add(jLabel180);
-        jLabel180.setBounds(255, 830, 239, 23);
+        jLabel180.setBounds(287, 830, 129, 23);
 
         MinorAsfiksia.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorAsfiksia.setName("MinorAsfiksia"); // NOI18N
@@ -3207,12 +3207,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MinorAsfiksia);
-        MinorAsfiksia.setBounds(498, 830, 70, 23);
+        MinorAsfiksia.setBounds(420, 830, 70, 23);
 
         jLabel181.setText("BBLR (< 2500 g) :");
         jLabel181.setName("jLabel181"); // NOI18N
         FormInput.add(jLabel181);
-        jLabel181.setBounds(572, 830, 208, 23);
+        jLabel181.setBounds(526, 830, 99, 23);
 
         MinorBBLR.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorBBLR.setName("MinorBBLR"); // NOI18N
@@ -3227,13 +3227,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MinorBBLR);
-        MinorBBLR.setBounds(784, 830, 70, 23);
+        MinorBBLR.setBounds(629, 830, 70, 23);
 
         jLabel182.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel182.setText("Usia Kehamilan < 37 Minggu");
         jLabel182.setName("jLabel182"); // NOI18N
         FormInput.add(jLabel182);
-        jLabel182.setBounds(99, 860, 142, 23);
+        jLabel182.setBounds(99, 860, 156, 23);
 
         MinorUK37.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorUK37.setName("MinorUK37"); // NOI18N
@@ -3253,7 +3253,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel183.setText("Gemelli :");
         jLabel183.setName("jLabel183"); // NOI18N
         FormInput.add(jLabel183);
-        jLabel183.setBounds(325, 860, 149, 23);
+        jLabel183.setBounds(357, 860, 53, 23);
 
         MinorGemelli.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorGemelli.setName("MinorGemelli"); // NOI18N
@@ -3268,12 +3268,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MinorGemelli);
-        MinorGemelli.setBounds(478, 860, 70, 23);
+        MinorGemelli.setBounds(414, 860, 70, 23);
 
         jLabel184.setText("Keputihan Tidak Diobati :");
         jLabel184.setName("jLabel184"); // NOI18N
         FormInput.add(jLabel184);
-        jLabel184.setBounds(552, 860, 228, 23);
+        jLabel184.setBounds(520, 860, 133, 23);
 
         MinorKeputihan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorKeputihan.setName("MinorKeputihan"); // NOI18N
@@ -3288,13 +3288,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MinorKeputihan);
-        MinorKeputihan.setBounds(784, 860, 70, 23);
+        MinorKeputihan.setBounds(657, 860, 70, 23);
 
         jLabel185.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel185.setText("ISK/Tersangka ISK Ibu");
         jLabel185.setName("jLabel185"); // NOI18N
         FormInput.add(jLabel185);
-        jLabel185.setBounds(99, 890, 113, 23);
+        jLabel185.setBounds(99, 890, 127, 23);
 
         MinorISKIbu.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorISKIbu.setName("MinorISKIbu"); // NOI18N
@@ -3314,7 +3314,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel186.setText("Ibu Suhu > 37,5 °C :");
         jLabel186.setName("jLabel186"); // NOI18N
         FormInput.add(jLabel186);
-        jLabel186.setBounds(296, 890, 484, 23);
+        jLabel186.setBounds(328, 890, 114, 23);
 
         MinorIbuSuhu.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         MinorIbuSuhu.setName("MinorIbuSuhu"); // NOI18N
@@ -3329,7 +3329,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MinorIbuSuhu);
-        MinorIbuSuhu.setBounds(784, 890, 70, 23);
+        MinorIbuSuhu.setBounds(446, 890, 70, 23);
 
         jLabel187.setText(":");
         jLabel187.setName("jLabel187"); // NOI18N
@@ -3340,7 +3340,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel188.setText("Jumlah Faktor Mayor");
         jLabel188.setName("jLabel188"); // NOI18N
         FormInput.add(jLabel188);
-        jLabel188.setBounds(44, 920, 104, 23);
+        jLabel188.setBounds(44, 920, 118, 23);
 
         TotalMayor.setEditable(false);
         TotalMayor.setHighlighter(null);
@@ -3351,24 +3351,24 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel189.setText("Minor :");
         jLabel189.setName("jLabel189"); // NOI18N
         FormInput.add(jLabel189);
-        jLabel189.setBounds(202, 920, 42, 23);
+        jLabel189.setBounds(228, 920, 44, 23);
 
         TotalMinor.setEditable(false);
         TotalMinor.setHighlighter(null);
         TotalMinor.setName("TotalMinor"); // NOI18N
         FormInput.add(TotalMinor);
-        TotalMinor.setBounds(248, 920, 40, 23);
+        TotalMinor.setBounds(276, 920, 40, 23);
 
         jLabel190.setText("Kesimpulan :");
         jLabel190.setName("jLabel190"); // NOI18N
         FormInput.add(jLabel190);
-        jLabel190.setBounds(292, 920, 71, 23);
+        jLabel190.setBounds(346, 920, 73, 23);
 
         KesimpulanSepsis.setEditable(false);
         KesimpulanSepsis.setHighlighter(null);
         KesimpulanSepsis.setName("KesimpulanSepsis"); // NOI18N
         FormInput.add(KesimpulanSepsis);
-        KesimpulanSepsis.setBounds(367, 920, 487, 23);
+        KesimpulanSepsis.setBounds(423, 920, 431, 23);
 
         jLabel191.setText(":");
         jLabel191.setName("jLabel191"); // NOI18N
@@ -3379,7 +3379,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel192.setText("Keterangan");
         jLabel192.setName("jLabel192"); // NOI18N
         FormInput.add(jLabel192);
-        jLabel192.setBounds(44, 950, 58, 23);
+        jLabel192.setBounds(44, 950, 72, 23);
 
         jLabel193.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel193.setText("Berisiko sepsis bila ada 1 faktor mayor atau lebih, atau 2 faktor minor atau lebih");
@@ -3409,7 +3409,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel196.setText("BB Lahir");
         jLabel196.setName("jLabel196"); // NOI18N
         FormInput.add(jLabel196);
-        jLabel196.setBounds(44, 1000, 42, 23);
+        jLabel196.setBounds(44, 1000, 56, 23);
 
         BBLahir.setFocusTraversalPolicyProvider(true);
         BBLahir.setName("BBLahir"); // NOI18N
@@ -3425,12 +3425,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel197.setText("Gram");
         jLabel197.setName("jLabel197"); // NOI18N
         FormInput.add(jLabel197);
-        jLabel197.setBounds(145, 1000, 32, 23);
+        jLabel197.setBounds(143, 1000, 30, 23);
 
         jLabel198.setText("BB Sekarang :");
         jLabel198.setName("jLabel198"); // NOI18N
         FormInput.add(jLabel198);
-        jLabel198.setBounds(181, 1000, 98, 23);
+        jLabel198.setBounds(201, 1000, 79, 23);
 
         BBSekarang.setFocusTraversalPolicyProvider(true);
         BBSekarang.setName("BBSekarang"); // NOI18N
@@ -3440,18 +3440,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BBSekarang);
-        BBSekarang.setBounds(283, 1000, 45, 23);
+        BBSekarang.setBounds(284, 1000, 45, 23);
 
         jLabel199.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel199.setText("Gram");
         jLabel199.setName("jLabel199"); // NOI18N
         FormInput.add(jLabel199);
-        jLabel199.setBounds(332, 1000, 32, 23);
+        jLabel199.setBounds(331, 1000, 30, 23);
 
         jLabel200.setText("PB :");
         jLabel200.setName("jLabel200"); // NOI18N
         FormInput.add(jLabel200);
-        jLabel200.setBounds(368, 1000, 49, 23);
+        jLabel200.setBounds(389, 1000, 30, 23);
 
         PB.setFocusTraversalPolicyProvider(true);
         PB.setName("PB"); // NOI18N
@@ -3461,18 +3461,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PB);
-        PB.setBounds(421, 1000, 40, 23);
+        PB.setBounds(423, 1000, 40, 23);
 
         jLabel201.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel201.setText("Cm");
         jLabel201.setName("jLabel201"); // NOI18N
         FormInput.add(jLabel201);
-        jLabel201.setBounds(465, 1000, 22, 23);
+        jLabel201.setBounds(465, 1000, 20, 23);
 
         jLabel202.setText("LK :");
         jLabel202.setName("jLabel202"); // NOI18N
         FormInput.add(jLabel202);
-        jLabel202.setBounds(491, 1000, 48, 23);
+        jLabel202.setBounds(513, 1000, 29, 23);
 
         LK.setFocusTraversalPolicyProvider(true);
         LK.setName("LK"); // NOI18N
@@ -3482,18 +3482,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(LK);
-        LK.setBounds(543, 1000, 40, 23);
+        LK.setBounds(546, 1000, 40, 23);
 
         jLabel203.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel203.setText("Cm");
         jLabel203.setName("jLabel203"); // NOI18N
         FormInput.add(jLabel203);
-        jLabel203.setBounds(587, 1000, 22, 23);
+        jLabel203.setBounds(588, 1000, 20, 23);
 
         jLabel204.setText("LD :");
         jLabel204.setName("jLabel204"); // NOI18N
         FormInput.add(jLabel204);
-        jLabel204.setBounds(613, 1000, 49, 23);
+        jLabel204.setBounds(636, 1000, 30, 23);
 
         LD.setFocusTraversalPolicyProvider(true);
         LD.setName("LD"); // NOI18N
@@ -3503,18 +3503,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(LD);
-        LD.setBounds(666, 1000, 40, 23);
+        LD.setBounds(670, 1000, 40, 23);
 
         jLabel205.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel205.setText("Cm");
         jLabel205.setName("jLabel205"); // NOI18N
         FormInput.add(jLabel205);
-        jLabel205.setBounds(710, 1000, 22, 23);
+        jLabel205.setBounds(712, 1000, 20, 23);
 
         jLabel206.setText("LP :");
         jLabel206.setName("jLabel206"); // NOI18N
         FormInput.add(jLabel206);
-        jLabel206.setBounds(736, 1000, 48, 23);
+        jLabel206.setBounds(759, 1000, 29, 23);
 
         LP.setFocusTraversalPolicyProvider(true);
         LP.setName("LP"); // NOI18N
@@ -3524,13 +3524,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(LP);
-        LP.setBounds(788, 1000, 40, 23);
+        LP.setBounds(792, 1000, 40, 23);
 
         jLabel207.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel207.setText("Cm");
         jLabel207.setName("jLabel207"); // NOI18N
         FormInput.add(jLabel207);
-        jLabel207.setBounds(832, 1000, 22, 23);
+        jLabel207.setBounds(834, 1000, 20, 23);
 
         jLabel208.setText(":");
         jLabel208.setName("jLabel208"); // NOI18N
@@ -3541,7 +3541,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel209.setText("Usia Gestasi (Ballard)");
         jLabel209.setName("jLabel209"); // NOI18N
         FormInput.add(jLabel209);
-        jLabel209.setBounds(44, 1030, 106, 23);
+        jLabel209.setBounds(44, 1030, 120, 23);
 
         UsiaGestasi.setFocusTraversalPolicyProvider(true);
         UsiaGestasi.setName("UsiaGestasi"); // NOI18N
@@ -3557,12 +3557,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel210.setText("Minggu");
         jLabel210.setName("jLabel210"); // NOI18N
         FormInput.add(jLabel210);
-        jLabel210.setBounds(194, 1030, 41, 23);
+        jLabel210.setBounds(192, 1030, 39, 23);
 
         jLabel211.setText("Masa Gestasi :");
         jLabel211.setName("jLabel211"); // NOI18N
         FormInput.add(jLabel211);
-        jLabel211.setBounds(239, 1030, 79, 23);
+        jLabel211.setBounds(267, 1030, 81, 23);
 
         MasaGestasi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Kurang Bulan", "Cukup Bulan", "Lebih Bulan" }));
         MasaGestasi.setName("MasaGestasi"); // NOI18N
@@ -3572,12 +3572,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MasaGestasi);
-        MasaGestasi.setBounds(322, 1030, 110, 23);
+        MasaGestasi.setBounds(352, 1030, 105, 23);
 
         jLabel212.setText("Pertumbuhan :");
         jLabel212.setName("jLabel212"); // NOI18N
         FormInput.add(jLabel212);
-        jLabel212.setBounds(436, 1030, 80, 23);
+        jLabel212.setBounds(493, 1030, 82, 23);
 
         Pertumbuhan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Sesuai Masa Kehamilan", "Kecil Masa Kehamilan", "Besar Masa Kehamilan" }));
         Pertumbuhan.setName("Pertumbuhan"); // NOI18N
@@ -3587,7 +3587,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Pertumbuhan);
-        Pertumbuhan.setBounds(520, 1030, 334, 23);
+        Pertumbuhan.setBounds(579, 1030, 155, 23);
 
         jLabel213.setText(":");
         jLabel213.setName("jLabel213"); // NOI18N
@@ -3598,7 +3598,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel214.setText("Golongan Darah Bayi");
         jLabel214.setName("jLabel214"); // NOI18N
         FormInput.add(jLabel214);
-        jLabel214.setBounds(44, 1060, 104, 23);
+        jLabel214.setBounds(44, 1060, 118, 23);
 
         GolDarahBayi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "A +", "A -", "B +", "B -", "AB +", "AB -", "O +", "O -", "-" }));
         GolDarahBayi.setName("GolDarahBayi"); // NOI18N
@@ -3608,12 +3608,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(GolDarahBayi);
-        GolDarahBayi.setBounds(158, 1060, 60, 23);
+        GolDarahBayi.setBounds(158, 1060, 70, 23);
 
         jLabel215.setText("Kelainan Kongenital :");
         jLabel215.setName("jLabel215"); // NOI18N
         FormInput.add(jLabel215);
-        jLabel215.setBounds(222, 1060, 111, 23);
+        jLabel215.setBounds(258, 1060, 113, 23);
 
         KelainanKongenital.setFocusTraversalPolicyProvider(true);
         KelainanKongenital.setName("KelainanKongenital"); // NOI18N
@@ -3623,7 +3623,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KelainanKongenital);
-        KelainanKongenital.setBounds(337, 1060, 517, 23);
+        KelainanKongenital.setBounds(375, 1060, 479, 23);
 
         jSeparator6.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator6.setForeground(new java.awt.Color(239, 244, 234));
@@ -3647,7 +3647,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel218.setText("Keadaan Umum");
         jLabel218.setName("jLabel218"); // NOI18N
         FormInput.add(jLabel218);
-        jLabel218.setBounds(44, 1110, 79, 23);
+        jLabel218.setBounds(44, 1110, 93, 23);
 
         KeadaanUmum.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Baik", "Sedang", "Lemah", "Buruk" }));
         KeadaanUmum.setName("KeadaanUmum"); // NOI18N
@@ -3657,12 +3657,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KeadaanUmum);
-        KeadaanUmum.setBounds(133, 1110, 80, 23);
+        KeadaanUmum.setBounds(133, 1110, 75, 23);
 
         jLabel219.setText("Aktivitas :");
         jLabel219.setName("jLabel219"); // NOI18N
         FormInput.add(jLabel219);
-        jLabel219.setBounds(217, 1110, 56, 23);
+        jLabel219.setBounds(240, 1110, 58, 23);
 
         Aktivitas.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Aktif", "Kurang Aktif", "Letargi", "Tidak Ada Respon" }));
         Aktivitas.setName("Aktivitas"); // NOI18N
@@ -3672,12 +3672,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Aktivitas);
-        Aktivitas.setBounds(277, 1110, 120, 23);
+        Aktivitas.setBounds(302, 1110, 130, 23);
 
         jLabel220.setText("Suhu :");
         jLabel220.setName("jLabel220"); // NOI18N
         FormInput.add(jLabel220);
-        jLabel220.setBounds(401, 1110, 40, 23);
+        jLabel220.setBounds(464, 1110, 42, 23);
 
         Suhu.setFocusTraversalPolicyProvider(true);
         Suhu.setName("Suhu"); // NOI18N
@@ -3687,18 +3687,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Suhu);
-        Suhu.setBounds(445, 1110, 40, 23);
+        Suhu.setBounds(510, 1110, 40, 23);
 
         jLabel221.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel221.setText("°C");
         jLabel221.setName("jLabel221"); // NOI18N
         FormInput.add(jLabel221);
-        jLabel221.setBounds(489, 1110, 18, 23);
+        jLabel221.setBounds(552, 1110, 17, 23);
 
         jLabel222.setText("HR :");
         jLabel222.setName("jLabel222"); // NOI18N
         FormInput.add(jLabel222);
-        jLabel222.setBounds(511, 1110, 30, 23);
+        jLabel222.setBounds(601, 1110, 32, 23);
 
         HR.setFocusTraversalPolicyProvider(true);
         HR.setName("HR"); // NOI18N
@@ -3708,18 +3708,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(HR);
-        HR.setBounds(545, 1110, 40, 23);
+        HR.setBounds(637, 1110, 40, 23);
 
         jLabel223.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel223.setText("x/mnt");
         jLabel223.setName("jLabel223"); // NOI18N
         FormInput.add(jLabel223);
-        jLabel223.setBounds(589, 1110, 35, 23);
+        jLabel223.setBounds(679, 1110, 33, 23);
 
         jLabel224.setText("RR :");
         jLabel224.setName("jLabel224"); // NOI18N
         FormInput.add(jLabel224);
-        jLabel224.setBounds(628, 1110, 29, 23);
+        jLabel224.setBounds(744, 1110, 31, 23);
 
         RR.setFocusTraversalPolicyProvider(true);
         RR.setName("RR"); // NOI18N
@@ -3729,13 +3729,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(RR);
-        RR.setBounds(661, 1110, 40, 23);
+        RR.setBounds(779, 1110, 40, 23);
 
         jLabel225.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel225.setText("x/mnt");
         jLabel225.setName("jLabel225"); // NOI18N
         FormInput.add(jLabel225);
-        jLabel225.setBounds(705, 1110, 35, 23);
+        jLabel225.setBounds(821, 1110, 33, 23);
 
         jLabel226.setText(":");
         jLabel226.setName("jLabel226"); // NOI18N
@@ -3746,7 +3746,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel227.setText("TD");
         jLabel227.setName("jLabel227"); // NOI18N
         FormInput.add(jLabel227);
-        jLabel227.setBounds(44, 1140, 16, 23);
+        jLabel227.setBounds(44, 1140, 30, 23);
 
         TD.setFocusTraversalPolicyProvider(true);
         TD.setName("TD"); // NOI18N
@@ -3762,12 +3762,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel228.setText("mmHg");
         jLabel228.setName("jLabel228"); // NOI18N
         FormInput.add(jLabel228);
-        jLabel228.setBounds(124, 1140, 38, 23);
+        jLabel228.setBounds(122, 1140, 36, 23);
 
         jLabel229.setText("SpO2 Pre-Duktal :");
         jLabel229.setName("jLabel229"); // NOI18N
         FormInput.add(jLabel229);
-        jLabel229.setBounds(166, 1140, 96, 23);
+        jLabel229.setBounds(194, 1140, 98, 23);
 
         SpO2Pre.setFocusTraversalPolicyProvider(true);
         SpO2Pre.setName("SpO2Pre"); // NOI18N
@@ -3777,18 +3777,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SpO2Pre);
-        SpO2Pre.setBounds(266, 1140, 40, 23);
+        SpO2Pre.setBounds(296, 1140, 40, 23);
 
         jLabel230.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel230.setText("%");
         jLabel230.setName("jLabel230"); // NOI18N
         FormInput.add(jLabel230);
-        jLabel230.setBounds(310, 1140, 17, 23);
+        jLabel230.setBounds(338, 1140, 10, 23);
 
         jLabel231.setText("Post-Duktal :");
         jLabel231.setName("jLabel231"); // NOI18N
         FormInput.add(jLabel231);
-        jLabel231.setBounds(331, 1140, 71, 23);
+        jLabel231.setBounds(384, 1140, 73, 23);
 
         SpO2Post.setFocusTraversalPolicyProvider(true);
         SpO2Post.setName("SpO2Post"); // NOI18N
@@ -3798,18 +3798,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SpO2Post);
-        SpO2Post.setBounds(406, 1140, 40, 23);
+        SpO2Post.setBounds(461, 1140, 40, 23);
 
         jLabel232.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel232.setText("%");
         jLabel232.setName("jLabel232"); // NOI18N
         FormInput.add(jLabel232);
-        jLabel232.setBounds(450, 1140, 17, 23);
+        jLabel232.setBounds(503, 1140, 10, 23);
 
         jLabel233.setText("GDS :");
         jLabel233.setName("jLabel233"); // NOI18N
         FormInput.add(jLabel233);
-        jLabel233.setBounds(471, 1140, 36, 23);
+        jLabel233.setBounds(549, 1140, 38, 23);
 
         GDS.setFocusTraversalPolicyProvider(true);
         GDS.setName("GDS"); // NOI18N
@@ -3819,18 +3819,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(GDS);
-        GDS.setBounds(511, 1140, 40, 23);
+        GDS.setBounds(591, 1140, 40, 23);
 
         jLabel234.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel234.setText("mg/dL");
         jLabel234.setName("jLabel234"); // NOI18N
         FormInput.add(jLabel234);
-        jLabel234.setBounds(555, 1140, 37, 23);
+        jLabel234.setBounds(633, 1140, 35, 23);
 
         jLabel235.setText("CRT :");
         jLabel235.setName("jLabel235"); // NOI18N
         FormInput.add(jLabel235);
-        jLabel235.setBounds(596, 1140, 35, 23);
+        jLabel235.setBounds(704, 1140, 37, 23);
 
         CRT.setFocusTraversalPolicyProvider(true);
         CRT.setName("CRT"); // NOI18N
@@ -3840,13 +3840,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(CRT);
-        CRT.setBounds(635, 1140, 35, 23);
+        CRT.setBounds(745, 1140, 35, 23);
 
         jLabel236.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel236.setText("Detik");
         jLabel236.setName("jLabel236"); // NOI18N
         FormInput.add(jLabel236);
-        jLabel236.setBounds(674, 1140, 31, 23);
+        jLabel236.setBounds(782, 1140, 29, 23);
 
         jLabel237.setText(":");
         jLabel237.setName("jLabel237"); // NOI18N
@@ -3857,7 +3857,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel238.setText("Termoregulasi");
         jLabel238.setName("jLabel238"); // NOI18N
         FormInput.add(jLabel238);
-        jLabel238.setBounds(44, 1170, 71, 23);
+        jLabel238.setBounds(44, 1170, 85, 23);
 
         Termoregulasi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Inkubator", "Radiant Warmer", "Box Bayi", "Perawatan Metode Kanguru" }));
         Termoregulasi.setName("Termoregulasi"); // NOI18N
@@ -3867,12 +3867,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Termoregulasi);
-        Termoregulasi.setBounds(125, 1170, 170, 23);
+        Termoregulasi.setBounds(125, 1170, 175, 23);
 
         jLabel239.setText("Suhu Alat :");
         jLabel239.setName("jLabel239"); // NOI18N
         FormInput.add(jLabel239);
-        jLabel239.setBounds(299, 1170, 62, 23);
+        jLabel239.setBounds(336, 1170, 64, 23);
 
         SuhuAlat.setFocusTraversalPolicyProvider(true);
         SuhuAlat.setName("SuhuAlat"); // NOI18N
@@ -3882,18 +3882,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SuhuAlat);
-        SuhuAlat.setBounds(365, 1170, 40, 23);
+        SuhuAlat.setBounds(404, 1170, 40, 23);
 
         jLabel240.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel240.setText("°C");
         jLabel240.setName("jLabel240"); // NOI18N
         FormInput.add(jLabel240);
-        jLabel240.setBounds(409, 1170, 18, 23);
+        jLabel240.setBounds(446, 1170, 17, 23);
 
         jLabel241.setText("Kelembaban :");
         jLabel241.setName("jLabel241"); // NOI18N
         FormInput.add(jLabel241);
-        jLabel241.setBounds(431, 1170, 75, 23);
+        jLabel241.setBounds(499, 1170, 77, 23);
 
         Kelembaban.setFocusTraversalPolicyProvider(true);
         Kelembaban.setName("Kelembaban"); // NOI18N
@@ -3903,13 +3903,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Kelembaban);
-        Kelembaban.setBounds(510, 1170, 40, 23);
+        Kelembaban.setBounds(580, 1170, 40, 23);
 
         jLabel242.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel242.setText("%");
         jLabel242.setName("jLabel242"); // NOI18N
         FormInput.add(jLabel242);
-        jLabel242.setBounds(554, 1170, 17, 23);
+        jLabel242.setBounds(622, 1170, 10, 23);
 
         jSeparator7.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator7.setForeground(new java.awt.Color(239, 244, 234));
@@ -3954,18 +3954,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaDW1);
-        SkalaDW1.setBounds(300, 1240, 260, 23);
+        SkalaDW1.setBounds(300, 1240, 205, 23);
 
         jLabel247.setText("Nilai :");
         jLabel247.setName("jLabel247"); // NOI18N
         FormInput.add(jLabel247);
-        jLabel247.setBounds(564, 1240, 36, 23);
+        jLabel247.setBounds(541, 1240, 38, 23);
 
         NilaiDW1.setEditable(false);
         NilaiDW1.setHighlighter(null);
         NilaiDW1.setName("NilaiDW1"); // NOI18N
         FormInput.add(NilaiDW1);
-        NilaiDW1.setBounds(604, 1240, 40, 23);
+        NilaiDW1.setBounds(583, 1240, 40, 23);
 
         jLabel248.setText(":");
         jLabel248.setName("jLabel248"); // NOI18N
@@ -3991,18 +3991,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaDW2);
-        SkalaDW2.setBounds(300, 1270, 260, 23);
+        SkalaDW2.setBounds(300, 1270, 205, 23);
 
         jLabel250.setText("Nilai :");
         jLabel250.setName("jLabel250"); // NOI18N
         FormInput.add(jLabel250);
-        jLabel250.setBounds(564, 1270, 36, 23);
+        jLabel250.setBounds(541, 1270, 38, 23);
 
         NilaiDW2.setEditable(false);
         NilaiDW2.setHighlighter(null);
         NilaiDW2.setName("NilaiDW2"); // NOI18N
         FormInput.add(NilaiDW2);
-        NilaiDW2.setBounds(604, 1270, 40, 23);
+        NilaiDW2.setBounds(583, 1270, 40, 23);
 
         jLabel251.setText(":");
         jLabel251.setName("jLabel251"); // NOI18N
@@ -4028,18 +4028,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaDW3);
-        SkalaDW3.setBounds(300, 1300, 260, 23);
+        SkalaDW3.setBounds(300, 1300, 205, 23);
 
         jLabel253.setText("Nilai :");
         jLabel253.setName("jLabel253"); // NOI18N
         FormInput.add(jLabel253);
-        jLabel253.setBounds(564, 1300, 36, 23);
+        jLabel253.setBounds(541, 1300, 38, 23);
 
         NilaiDW3.setEditable(false);
         NilaiDW3.setHighlighter(null);
         NilaiDW3.setName("NilaiDW3"); // NOI18N
         FormInput.add(NilaiDW3);
-        NilaiDW3.setBounds(604, 1300, 40, 23);
+        NilaiDW3.setBounds(583, 1300, 40, 23);
 
         jLabel254.setText(":");
         jLabel254.setName("jLabel254"); // NOI18N
@@ -4065,18 +4065,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaDW4);
-        SkalaDW4.setBounds(300, 1330, 260, 23);
+        SkalaDW4.setBounds(300, 1330, 205, 23);
 
         jLabel256.setText("Nilai :");
         jLabel256.setName("jLabel256"); // NOI18N
         FormInput.add(jLabel256);
-        jLabel256.setBounds(564, 1330, 36, 23);
+        jLabel256.setBounds(541, 1330, 38, 23);
 
         NilaiDW4.setEditable(false);
         NilaiDW4.setHighlighter(null);
         NilaiDW4.setName("NilaiDW4"); // NOI18N
         FormInput.add(NilaiDW4);
-        NilaiDW4.setBounds(604, 1330, 40, 23);
+        NilaiDW4.setBounds(583, 1330, 40, 23);
 
         jLabel257.setText(":");
         jLabel257.setName("jLabel257"); // NOI18N
@@ -4102,18 +4102,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaDW5);
-        SkalaDW5.setBounds(300, 1360, 260, 23);
+        SkalaDW5.setBounds(300, 1360, 205, 23);
 
         jLabel259.setText("Nilai :");
         jLabel259.setName("jLabel259"); // NOI18N
         FormInput.add(jLabel259);
-        jLabel259.setBounds(564, 1360, 36, 23);
+        jLabel259.setBounds(541, 1360, 38, 23);
 
         NilaiDW5.setEditable(false);
         NilaiDW5.setHighlighter(null);
         NilaiDW5.setName("NilaiDW5"); // NOI18N
         FormInput.add(NilaiDW5);
-        NilaiDW5.setBounds(604, 1360, 40, 23);
+        NilaiDW5.setBounds(583, 1360, 40, 23);
 
         jLabel260.setText(":");
         jLabel260.setName("jLabel260"); // NOI18N
@@ -4135,13 +4135,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel262.setText("Kategori :");
         jLabel262.setName("jLabel262"); // NOI18N
         FormInput.add(jLabel262);
-        jLabel262.setBounds(344, 1390, 56, 23);
+        jLabel262.setBounds(370, 1390, 58, 23);
 
         KategoriDW.setEditable(false);
         KategoriDW.setHighlighter(null);
         KategoriDW.setName("KategoriDW"); // NOI18N
         FormInput.add(KategoriDW);
-        KategoriDW.setBounds(404, 1390, 450, 23);
+        KategoriDW.setBounds(432, 1390, 422, 23);
 
         jLabel263.setText(":");
         jLabel263.setName("jLabel263"); // NOI18N
@@ -4152,7 +4152,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel264.setText("Pola Napas");
         jLabel264.setName("jLabel264"); // NOI18N
         FormInput.add(jLabel264);
-        jLabel264.setBounds(99, 1420, 56, 23);
+        jLabel264.setBounds(99, 1420, 70, 23);
 
         PolaNapas.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Teratur", "Tidak Teratur", "Periodik", "Apnea" }));
         PolaNapas.setName("PolaNapas"); // NOI18N
@@ -4162,12 +4162,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PolaNapas);
-        PolaNapas.setBounds(165, 1420, 100, 23);
+        PolaNapas.setBounds(165, 1420, 105, 23);
 
         jLabel265.setText("Suara Napas :");
         jLabel265.setName("jLabel265"); // NOI18N
         FormInput.add(jLabel265);
-        jLabel265.setBounds(269, 1420, 76, 23);
+        jLabel265.setBounds(300, 1420, 78, 23);
 
         SuaraNapas.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Vesikuler", "Ronchi", "Wheezing", "Stridor" }));
         SuaraNapas.setName("SuaraNapas"); // NOI18N
@@ -4177,12 +4177,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SuaraNapas);
-        SuaraNapas.setBounds(349, 1420, 90, 23);
+        SuaraNapas.setBounds(382, 1420, 90, 23);
 
         jLabel266.setText("Episode Apnea :");
         jLabel266.setName("jLabel266"); // NOI18N
         FormInput.add(jLabel266);
-        jLabel266.setBounds(443, 1420, 87, 23);
+        jLabel266.setBounds(502, 1420, 89, 23);
 
         EpisodeApnea.setFocusTraversalPolicyProvider(true);
         EpisodeApnea.setName("EpisodeApnea"); // NOI18N
@@ -4192,7 +4192,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(EpisodeApnea);
-        EpisodeApnea.setBounds(534, 1420, 320, 23);
+        EpisodeApnea.setBounds(595, 1420, 259, 23);
 
         jLabel267.setText(":");
         jLabel267.setName("jLabel267"); // NOI18N
@@ -4203,7 +4203,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel268.setText("Pernapasan Cuping Hidung");
         jLabel268.setName("jLabel268"); // NOI18N
         FormInput.add(jLabel268);
-        jLabel268.setBounds(99, 1450, 133, 23);
+        jLabel268.setBounds(99, 1450, 147, 23);
 
         CupingHidung.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "Ada" }));
         CupingHidung.setName("CupingHidung"); // NOI18N
@@ -4213,12 +4213,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(CupingHidung);
-        CupingHidung.setBounds(242, 1450, 80, 23);
+        CupingHidung.setBounds(242, 1450, 90, 23);
 
         jLabel269.setText("Alat Bantu Napas :");
         jLabel269.setName("jLabel269"); // NOI18N
         FormInput.add(jLabel269);
-        jLabel269.setBounds(326, 1450, 99, 23);
+        jLabel269.setBounds(368, 1450, 101, 23);
 
         AlatBantuNapas.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "Nasal Kanul", "Headbox", "CPAP", "HFNC", "NIPPV", "Ventilator Konvensional", "HFOV" }));
         AlatBantuNapas.setName("AlatBantuNapas"); // NOI18N
@@ -4228,7 +4228,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(AlatBantuNapas);
-        AlatBantuNapas.setBounds(429, 1450, 160, 23);
+        AlatBantuNapas.setBounds(473, 1450, 155, 23);
 
         jLabel270.setText(":");
         jLabel270.setName("jLabel270"); // NOI18N
@@ -4239,7 +4239,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel271.setText("Setting Alat Bantu Napas");
         jLabel271.setName("jLabel271"); // NOI18N
         FormInput.add(jLabel271);
-        jLabel271.setBounds(99, 1480, 123, 23);
+        jLabel271.setBounds(99, 1480, 137, 23);
 
         SettingAlatBantu.setFocusTraversalPolicyProvider(true);
         SettingAlatBantu.setName("SettingAlatBantu"); // NOI18N
@@ -4249,12 +4249,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SettingAlatBantu);
-        SettingAlatBantu.setBounds(232, 1480, 300, 23);
+        SettingAlatBantu.setBounds(232, 1480, 276, 23);
 
         jLabel272.setText("ETT :");
         jLabel272.setName("jLabel272"); // NOI18N
         FormInput.add(jLabel272);
-        jLabel272.setBounds(536, 1480, 34, 23);
+        jLabel272.setBounds(538, 1480, 36, 23);
 
         ETT.setFocusTraversalPolicyProvider(true);
         ETT.setName("ETT"); // NOI18N
@@ -4264,7 +4264,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ETT);
-        ETT.setBounds(574, 1480, 280, 23);
+        ETT.setBounds(578, 1480, 276, 23);
 
         jLabel273.setText(":");
         jLabel273.setName("jLabel273"); // NOI18N
@@ -4275,7 +4275,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel274.setText("Surfaktan");
         jLabel274.setName("jLabel274"); // NOI18N
         FormInput.add(jLabel274);
-        jLabel274.setBounds(99, 1510, 49, 23);
+        jLabel274.setBounds(99, 1510, 63, 23);
 
         Surfaktan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         Surfaktan.setName("Surfaktan"); // NOI18N
@@ -4295,7 +4295,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetSurfaktan);
-        KetSurfaktan.setBounds(232, 1510, 622, 23);
+        KetSurfaktan.setBounds(231, 1510, 623, 23);
 
         jLabel275.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel275.setText("Sistem Kardiovaskuler :");
@@ -4312,7 +4312,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel277.setText("Irama Jantung");
         jLabel277.setName("jLabel277"); // NOI18N
         FormInput.add(jLabel277);
-        jLabel277.setBounds(99, 1560, 73, 23);
+        jLabel277.setBounds(99, 1560, 87, 23);
 
         IramaJantung.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Reguler", "Irreguler" }));
         IramaJantung.setName("IramaJantung"); // NOI18N
@@ -4322,12 +4322,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(IramaJantung);
-        IramaJantung.setBounds(182, 1560, 90, 23);
+        IramaJantung.setBounds(182, 1560, 85, 23);
 
         jLabel278.setText("Bunyi Jantung :");
         jLabel278.setName("jLabel278"); // NOI18N
         FormInput.add(jLabel278);
-        jLabel278.setBounds(276, 1560, 84, 23);
+        jLabel278.setBounds(301, 1560, 86, 23);
 
         BunyiJantung.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Normal", "Murmur", "Gallop" }));
         BunyiJantung.setName("BunyiJantung"); // NOI18N
@@ -4337,12 +4337,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BunyiJantung);
-        BunyiJantung.setBounds(364, 1560, 90, 23);
+        BunyiJantung.setBounds(391, 1560, 80, 23);
 
         jLabel279.setText("Nadi Femoral :");
         jLabel279.setName("jLabel279"); // NOI18N
         FormInput.add(jLabel279);
-        jLabel279.setBounds(458, 1560, 79, 23);
+        jLabel279.setBounds(505, 1560, 81, 23);
 
         NadiFemoral.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Teraba Kuat", "Teraba Lemah", "Tidak Teraba" }));
         NadiFemoral.setName("NadiFemoral"); // NOI18N
@@ -4352,12 +4352,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(NadiFemoral);
-        NadiFemoral.setBounds(541, 1560, 110, 23);
+        NadiFemoral.setBounds(590, 1560, 110, 23);
 
         jLabel280.setText("Akral :");
         jLabel280.setName("jLabel280"); // NOI18N
         FormInput.add(jLabel280);
-        jLabel280.setBounds(655, 1560, 40, 23);
+        jLabel280.setBounds(733, 1560, 42, 23);
 
         Akral.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Hangat", "Dingin" }));
         Akral.setName("Akral"); // NOI18N
@@ -4367,7 +4367,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Akral);
-        Akral.setBounds(699, 1560, 155, 23);
+        Akral.setBounds(779, 1560, 75, 23);
 
         jLabel281.setText(":");
         jLabel281.setName("jLabel281"); // NOI18N
@@ -4378,7 +4378,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel282.setText("Edema");
         jLabel282.setName("jLabel282"); // NOI18N
         FormInput.add(jLabel282);
-        jLabel282.setBounds(99, 1590, 35, 23);
+        jLabel282.setBounds(99, 1590, 49, 23);
 
         Edema.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         Edema.setName("Edema"); // NOI18N
@@ -4393,7 +4393,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel283.setText("Warna/Perfusi Kulit :");
         jLabel283.setName("jLabel283"); // NOI18N
         FormInput.add(jLabel283);
-        jLabel283.setBounds(218, 1590, 109, 23);
+        jLabel283.setBounds(250, 1590, 111, 23);
 
         Perfusi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Merah Muda", "Pucat", "Sianosis Perifer", "Sianosis Sentral", "Mottled" }));
         Perfusi.setName("Perfusi"); // NOI18N
@@ -4403,7 +4403,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Perfusi);
-        Perfusi.setBounds(331, 1590, 130, 23);
+        Perfusi.setBounds(365, 1590, 115, 23);
 
         jLabel284.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel284.setText("Akses Vaskuler :");
@@ -4415,7 +4415,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel285.setText("IV Perifer");
         jLabel285.setName("jLabel285"); // NOI18N
         FormInput.add(jLabel285);
-        jLabel285.setBounds(99, 1640, 48, 23);
+        jLabel285.setBounds(99, 1640, 62, 23);
 
         AksesIVPerifer.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         AksesIVPerifer.setName("AksesIVPerifer"); // NOI18N
@@ -4430,7 +4430,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel286.setText("Kateter Vena Umbilikal (UVC) :");
         jLabel286.setName("jLabel286"); // NOI18N
         FormInput.add(jLabel286);
-        jLabel286.setBounds(231, 1640, 235, 23);
+        jLabel286.setBounds(263, 1640, 160, 23);
 
         AksesUVC.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         AksesUVC.setName("AksesUVC"); // NOI18N
@@ -4440,12 +4440,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(AksesUVC);
-        AksesUVC.setBounds(470, 1640, 70, 23);
+        AksesUVC.setBounds(427, 1640, 70, 23);
 
         jLabel287.setText("Kateter Arteri Umbilikal (UAC) :");
         jLabel287.setName("jLabel287"); // NOI18N
         FormInput.add(jLabel287);
-        jLabel287.setBounds(544, 1640, 236, 23);
+        jLabel287.setBounds(533, 1640, 162, 23);
 
         AksesUAC.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         AksesUAC.setName("AksesUAC"); // NOI18N
@@ -4455,13 +4455,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(AksesUAC);
-        AksesUAC.setBounds(784, 1640, 70, 23);
+        AksesUAC.setBounds(699, 1640, 70, 23);
 
         jLabel288.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel288.setText("PICC");
         jLabel288.setName("jLabel288"); // NOI18N
         FormInput.add(jLabel288);
-        jLabel288.setBounds(99, 1670, 25, 23);
+        jLabel288.setBounds(99, 1670, 39, 23);
 
         AksesPICC.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         AksesPICC.setName("AksesPICC"); // NOI18N
@@ -4476,7 +4476,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel289.setText("Lokasi/Tgl/Kedalaman :");
         jLabel289.setName("jLabel289"); // NOI18N
         FormInput.add(jLabel289);
-        jLabel289.setBounds(208, 1670, 122, 23);
+        jLabel289.setBounds(234, 1670, 124, 23);
 
         KetAksesVaskuler.setFocusTraversalPolicyProvider(true);
         KetAksesVaskuler.setName("KetAksesVaskuler"); // NOI18N
@@ -4486,7 +4486,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetAksesVaskuler);
-        KetAksesVaskuler.setBounds(334, 1670, 520, 23);
+        KetAksesVaskuler.setBounds(362, 1670, 492, 23);
 
         jLabel290.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel290.setText("Sistem Persyarafan :");
@@ -4503,7 +4503,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel292.setText("Tangis");
         jLabel292.setName("jLabel292"); // NOI18N
         FormInput.add(jLabel292);
-        jLabel292.setBounds(99, 1720, 34, 23);
+        jLabel292.setBounds(99, 1720, 48, 23);
 
         Tangis.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Kuat", "Lemah", "Merintih", "Melengking", "Tidak Menangis" }));
         Tangis.setName("Tangis"); // NOI18N
@@ -4513,12 +4513,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Tangis);
-        Tangis.setBounds(143, 1720, 110, 23);
+        Tangis.setBounds(143, 1720, 115, 23);
 
         jLabel293.setText("Tonus Otot :");
         jLabel293.setName("jLabel293"); // NOI18N
         FormInput.add(jLabel293);
-        jLabel293.setBounds(257, 1720, 69, 23);
+        jLabel293.setBounds(294, 1720, 71, 23);
 
         Tonus.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Normal", "Hipotonus", "Hipertonus" }));
         Tonus.setName("Tonus"); // NOI18N
@@ -4528,12 +4528,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Tonus);
-        Tonus.setBounds(330, 1720, 100, 23);
+        Tonus.setBounds(369, 1720, 95, 23);
 
         jLabel294.setText("Ubun-ubun Besar :");
         jLabel294.setName("jLabel294"); // NOI18N
         FormInput.add(jLabel294);
-        jLabel294.setBounds(434, 1720, 100, 23);
+        jLabel294.setBounds(500, 1720, 102, 23);
 
         UbunUbun.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Datar", "Cekung", "Menonjol" }));
         UbunUbun.setName("UbunUbun"); // NOI18N
@@ -4543,7 +4543,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(UbunUbun);
-        UbunUbun.setBounds(538, 1720, 316, 23);
+        UbunUbun.setBounds(606, 1720, 85, 23);
 
         jLabel295.setText(":");
         jLabel295.setName("jLabel295"); // NOI18N
@@ -4554,7 +4554,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel296.setText("Kejang");
         jLabel296.setName("jLabel296"); // NOI18N
         FormInput.add(jLabel296);
-        jLabel296.setBounds(99, 1750, 35, 23);
+        jLabel296.setBounds(99, 1750, 49, 23);
 
         Kejang.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         Kejang.setName("Kejang"); // NOI18N
@@ -4574,12 +4574,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetKejang);
-        KetKejang.setBounds(218, 1750, 250, 23);
+        KetKejang.setBounds(217, 1750, 275, 23);
 
         jLabel297.setText("Pupil :");
         jLabel297.setName("jLabel297"); // NOI18N
         FormInput.add(jLabel297);
-        jLabel297.setBounds(472, 1750, 39, 23);
+        jLabel297.setBounds(522, 1750, 41, 23);
 
         Pupil.setFocusTraversalPolicyProvider(true);
         Pupil.setName("Pupil"); // NOI18N
@@ -4589,7 +4589,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Pupil);
-        Pupil.setBounds(515, 1750, 339, 23);
+        Pupil.setBounds(567, 1750, 287, 23);
 
         jLabel298.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel298.setText("Refleks :");
@@ -4601,7 +4601,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel299.setText("Hisap");
         jLabel299.setName("jLabel299"); // NOI18N
         FormInput.add(jLabel299);
-        jLabel299.setBounds(99, 1800, 29, 23);
+        jLabel299.setBounds(99, 1800, 43, 23);
 
         RefleksHisap.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         RefleksHisap.setName("RefleksHisap"); // NOI18N
@@ -4616,7 +4616,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel300.setText("Menelan :");
         jLabel300.setName("jLabel300"); // NOI18N
         FormInput.add(jLabel300);
-        jLabel300.setBounds(212, 1800, 87, 23);
+        jLabel300.setBounds(241, 1800, 58, 23);
 
         RefleksMenelan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         RefleksMenelan.setName("RefleksMenelan"); // NOI18N
@@ -4631,7 +4631,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel301.setText("Moro :");
         jLabel301.setName("jLabel301"); // NOI18N
         FormInput.add(jLabel301);
-        jLabel301.setBounds(377, 1800, 71, 23);
+        jLabel301.setBounds(406, 1800, 42, 23);
 
         RefleksMoro.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         RefleksMoro.setName("RefleksMoro"); // NOI18N
@@ -4646,7 +4646,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel302.setText("Rooting :");
         jLabel302.setName("jLabel302"); // NOI18N
         FormInput.add(jLabel302);
-        jLabel302.setBounds(526, 1800, 84, 23);
+        jLabel302.setBounds(555, 1800, 55, 23);
 
         RefleksRooting.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         RefleksRooting.setName("RefleksRooting"); // NOI18N
@@ -4661,7 +4661,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel303.setText("Genggam :");
         jLabel303.setName("jLabel303"); // NOI18N
         FormInput.add(jLabel303);
-        jLabel303.setBounds(688, 1800, 92, 23);
+        jLabel303.setBounds(716, 1800, 64, 23);
 
         RefleksGenggam.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         RefleksGenggam.setName("RefleksGenggam"); // NOI18N
@@ -4688,7 +4688,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel306.setText("Abdomen");
         jLabel306.setName("jLabel306"); // NOI18N
         FormInput.add(jLabel306);
-        jLabel306.setBounds(99, 1850, 48, 23);
+        jLabel306.setBounds(99, 1850, 62, 23);
 
         Abdomen.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Supel", "Distensi", "Tegang" }));
         Abdomen.setName("Abdomen"); // NOI18N
@@ -4703,7 +4703,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel307.setText("Bising Usus :");
         jLabel307.setName("jLabel307"); // NOI18N
         FormInput.add(jLabel307);
-        jLabel307.setBounds(241, 1850, 71, 23);
+        jLabel307.setBounds(273, 1850, 73, 23);
 
         BisingUsus.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Normal", "Menurun", "Meningkat", "Tidak Ada" }));
         BisingUsus.setName("BisingUsus"); // NOI18N
@@ -4713,12 +4713,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BisingUsus);
-        BisingUsus.setBounds(316, 1850, 90, 23);
+        BisingUsus.setBounds(350, 1850, 90, 23);
 
         jLabel308.setText("Muntah :");
         jLabel308.setName("jLabel308"); // NOI18N
         FormInput.add(jLabel308);
-        jLabel308.setBounds(410, 1850, 52, 23);
+        jLabel308.setBounds(476, 1850, 54, 23);
 
         Muntah.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         Muntah.setName("Muntah"); // NOI18N
@@ -4728,12 +4728,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Muntah);
-        Muntah.setBounds(466, 1850, 70, 23);
+        Muntah.setBounds(534, 1850, 70, 23);
 
         jLabel309.setText("Residu Lambung :");
         jLabel309.setName("jLabel309"); // NOI18N
         FormInput.add(jLabel309);
-        jLabel309.setBounds(540, 1850, 96, 23);
+        jLabel309.setBounds(640, 1850, 98, 23);
 
         ResiduLambung.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "Jernih", "Susu", "Hijau/Bilious", "Darah" }));
         ResiduLambung.setName("ResiduLambung"); // NOI18N
@@ -4743,7 +4743,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ResiduLambung);
-        ResiduLambung.setBounds(640, 1850, 214, 23);
+        ResiduLambung.setBounds(742, 1850, 100, 23);
 
         jLabel310.setText(":");
         jLabel310.setName("jLabel310"); // NOI18N
@@ -4754,7 +4754,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel311.setText("Mekonium Pertama");
         jLabel311.setName("jLabel311"); // NOI18N
         FormInput.add(jLabel311);
-        jLabel311.setBounds(99, 1880, 95, 23);
+        jLabel311.setBounds(99, 1880, 109, 23);
 
         Mekonium.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Belum", "Sudah" }));
         Mekonium.setName("Mekonium"); // NOI18N
@@ -4769,7 +4769,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel312.setText("Anus :");
         jLabel312.setName("jLabel312"); // NOI18N
         FormInput.add(jLabel312);
-        jLabel312.setBounds(278, 1880, 39, 23);
+        jLabel312.setBounds(288, 1880, 41, 23);
 
         Anus.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Paten", "Tidak Paten/Atresia" }));
         Anus.setName("Anus"); // NOI18N
@@ -4779,12 +4779,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Anus);
-        Anus.setBounds(321, 1880, 140, 23);
+        Anus.setBounds(333, 1880, 135, 23);
 
         jLabel313.setText("Selang :");
         jLabel313.setName("jLabel313"); // NOI18N
         FormInput.add(jLabel313);
-        jLabel313.setBounds(465, 1880, 48, 23);
+        jLabel313.setBounds(482, 1880, 50, 23);
 
         Selang.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "OGT", "NGT" }));
         Selang.setName("Selang"); // NOI18N
@@ -4794,12 +4794,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Selang);
-        Selang.setBounds(517, 1880, 90, 23);
+        Selang.setBounds(536, 1880, 90, 23);
 
         jLabel314.setText("Cara Minum :");
         jLabel314.setName("jLabel314"); // NOI18N
         FormInput.add(jLabel314);
-        jLabel314.setBounds(611, 1880, 73, 23);
+        jLabel314.setBounds(640, 1880, 75, 23);
 
         CaraMinum.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Puasa", "Menyusu Langsung", "Dot", "Cup/Sendok", "OGT/NGT" }));
         CaraMinum.setName("CaraMinum"); // NOI18N
@@ -4809,7 +4809,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(CaraMinum);
-        CaraMinum.setBounds(688, 1880, 166, 23);
+        CaraMinum.setBounds(719, 1880, 135, 23);
 
         jLabel315.setText(":");
         jLabel315.setName("jLabel315"); // NOI18N
@@ -4820,7 +4820,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel316.setText("Jenis Nutrisi");
         jLabel316.setName("jLabel316"); // NOI18N
         FormInput.add(jLabel316);
-        jLabel316.setBounds(99, 1910, 60, 23);
+        jLabel316.setBounds(99, 1910, 74, 23);
 
         JenisNutrisi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Puasa", "ASI", "ASI Perah", "Susu Formula", "Parenteral" }));
         JenisNutrisi.setName("JenisNutrisi"); // NOI18N
@@ -4830,12 +4830,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(JenisNutrisi);
-        JenisNutrisi.setBounds(169, 1910, 110, 23);
+        JenisNutrisi.setBounds(169, 1910, 105, 23);
 
         jLabel317.setText("Volume/Frekuensi :");
         jLabel317.setName("jLabel317"); // NOI18N
         FormInput.add(jLabel317);
-        jLabel317.setBounds(283, 1910, 102, 23);
+        jLabel317.setBounds(304, 1910, 104, 23);
 
         VolumeNutrisi.setFocusTraversalPolicyProvider(true);
         VolumeNutrisi.setName("VolumeNutrisi"); // NOI18N
@@ -4845,7 +4845,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(VolumeNutrisi);
-        VolumeNutrisi.setBounds(389, 1910, 465, 23);
+        VolumeNutrisi.setBounds(412, 1910, 442, 23);
 
         jLabel318.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel318.setText("Sistem Perkemihan dan Genitalia :");
@@ -4862,7 +4862,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel320.setText("BAK");
         jLabel320.setName("jLabel320"); // NOI18N
         FormInput.add(jLabel320);
-        jLabel320.setBounds(99, 1960, 22, 23);
+        jLabel320.setBounds(99, 1960, 36, 23);
 
         BAK.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Belum", "Sudah" }));
         BAK.setName("BAK"); // NOI18N
@@ -4877,7 +4877,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel321.setText("Produksi Urin :");
         jLabel321.setName("jLabel321"); // NOI18N
         FormInput.add(jLabel321);
-        jLabel321.setBounds(205, 1960, 80, 23);
+        jLabel321.setBounds(231, 1960, 82, 23);
 
         ProduksiUrin.setFocusTraversalPolicyProvider(true);
         ProduksiUrin.setName("ProduksiUrin"); // NOI18N
@@ -4887,12 +4887,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(ProduksiUrin);
-        ProduksiUrin.setBounds(289, 1960, 150, 23);
+        ProduksiUrin.setBounds(317, 1960, 131, 23);
 
         jLabel322.setText("Genitalia :");
         jLabel322.setName("jLabel322"); // NOI18N
         FormInput.add(jLabel322);
-        jLabel322.setBounds(443, 1960, 57, 23);
+        jLabel322.setBounds(478, 1960, 59, 23);
 
         Genitalia.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Normal", "Hipospadia", "Epispadia", "Ambigus", "Hidrokel", "Lainnya" }));
         Genitalia.setName("Genitalia"); // NOI18N
@@ -4902,7 +4902,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Genitalia);
-        Genitalia.setBounds(504, 1960, 100, 23);
+        Genitalia.setBounds(541, 1960, 95, 23);
 
         KetGenitalia.setFocusTraversalPolicyProvider(true);
         KetGenitalia.setName("KetGenitalia"); // NOI18N
@@ -4912,7 +4912,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetGenitalia);
-        KetGenitalia.setBounds(608, 1960, 246, 23);
+        KetGenitalia.setBounds(639, 1960, 215, 23);
 
         jLabel323.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel323.setText("Sistem Integumen dan Muskuloskeletal :");
@@ -4929,7 +4929,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel325.setText("Warna Kulit");
         jLabel325.setName("jLabel325"); // NOI18N
         FormInput.add(jLabel325);
-        jLabel325.setBounds(99, 2010, 58, 23);
+        jLabel325.setBounds(99, 2010, 72, 23);
 
         WarnaKulit.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Merah Muda", "Pucat", "Ikterik", "Sianosis", "Pletora" }));
         WarnaKulit.setName("WarnaKulit"); // NOI18N
@@ -4944,7 +4944,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel326.setText("Ikterik (Kramer) :");
         jLabel326.setName("jLabel326"); // NOI18N
         FormInput.add(jLabel326);
-        jLabel326.setBounds(271, 2010, 93, 23);
+        jLabel326.setBounds(303, 2010, 95, 23);
 
         Kramer.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "Zona 1", "Zona 2", "Zona 3", "Zona 4", "Zona 5" }));
         Kramer.setName("Kramer"); // NOI18N
@@ -4954,12 +4954,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Kramer);
-        Kramer.setBounds(368, 2010, 90, 23);
+        Kramer.setBounds(402, 2010, 90, 23);
 
         jLabel327.setText("Fototerapi :");
         jLabel327.setName("jLabel327"); // NOI18N
         FormInput.add(jLabel327);
-        jLabel327.setBounds(462, 2010, 64, 23);
+        jLabel327.setBounds(528, 2010, 66, 23);
 
         Fototerapi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         Fototerapi.setName("Fototerapi"); // NOI18N
@@ -4969,7 +4969,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Fototerapi);
-        Fototerapi.setBounds(530, 2010, 70, 23);
+        Fototerapi.setBounds(598, 2010, 70, 23);
 
         jLabel328.setText(":");
         jLabel328.setName("jLabel328"); // NOI18N
@@ -4980,7 +4980,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel329.setText("Tali Pusat");
         jLabel329.setName("jLabel329"); // NOI18N
         FormInput.add(jLabel329);
-        jLabel329.setBounds(99, 2040, 49, 23);
+        jLabel329.setBounds(99, 2040, 63, 23);
 
         TaliPusat.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Segar", "Basah", "Kering", "Kemerahan/Berbau", "Terpasang Kateter Umbilikal" }));
         TaliPusat.setName("TaliPusat"); // NOI18N
@@ -4990,12 +4990,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(TaliPusat);
-        TaliPusat.setBounds(158, 2040, 190, 23);
+        TaliPusat.setBounds(158, 2040, 175, 23);
 
         jLabel330.setText("Kulit :");
         jLabel330.setName("jLabel330"); // NOI18N
         FormInput.add(jLabel330);
-        jLabel330.setBounds(352, 2040, 37, 23);
+        jLabel330.setBounds(369, 2040, 39, 23);
 
         Kulit.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Utuh", "Ruam", "Lecet/Luka", "Memar", "Petekie", "Bula" }));
         Kulit.setName("Kulit"); // NOI18N
@@ -5005,7 +5005,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Kulit);
-        Kulit.setBounds(393, 2040, 100, 23);
+        Kulit.setBounds(412, 2040, 95, 23);
 
         jLabel331.setText(":");
         jLabel331.setName("jLabel331"); // NOI18N
@@ -5016,7 +5016,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel332.setText("Risiko Luka Tekan/Alat");
         jLabel332.setName("jLabel332"); // NOI18N
         FormInput.add(jLabel332);
-        jLabel332.setBounds(99, 2070, 112, 23);
+        jLabel332.setBounds(99, 2070, 126, 23);
 
         RisikoLukaTekan.setFocusTraversalPolicyProvider(true);
         RisikoLukaTekan.setName("RisikoLukaTekan"); // NOI18N
@@ -5037,7 +5037,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel334.setText("Gerakan");
         jLabel334.setName("jLabel334"); // NOI18N
         FormInput.add(jLabel334);
-        jLabel334.setBounds(99, 2100, 42, 23);
+        jLabel334.setBounds(99, 2100, 56, 23);
 
         Gerakan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Aktif", "Kurang Aktif", "Tidak Aktif" }));
         Gerakan.setName("Gerakan"); // NOI18N
@@ -5047,12 +5047,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Gerakan);
-        Gerakan.setBounds(151, 2100, 110, 23);
+        Gerakan.setBounds(151, 2100, 100, 23);
 
         jLabel335.setText("Kelainan/Trauma Lahir :");
         jLabel335.setName("jLabel335"); // NOI18N
         FormInput.add(jLabel335);
-        jLabel335.setBounds(265, 2100, 125, 23);
+        jLabel335.setBounds(281, 2100, 127, 23);
 
         KelainanTraumaLahir.setFocusTraversalPolicyProvider(true);
         KelainanTraumaLahir.setName("KelainanTraumaLahir"); // NOI18N
@@ -5062,7 +5062,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KelainanTraumaLahir);
-        KelainanTraumaLahir.setBounds(394, 2100, 460, 23);
+        KelainanTraumaLahir.setBounds(412, 2100, 442, 23);
 
         jSeparator8.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator8.setForeground(new java.awt.Color(239, 244, 234));
@@ -5086,7 +5086,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel338.setText("Kondisi Psikologis Orang Tua");
         jLabel338.setName("jLabel338"); // NOI18N
         FormInput.add(jLabel338);
-        jLabel338.setBounds(44, 2150, 142, 23);
+        jLabel338.setBounds(44, 2150, 156, 23);
 
         KondisiPsikologis.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tenang", "Cemas", "Takut", "Sedih", "Marah", "Lainnya" }));
         KondisiPsikologis.setName("KondisiPsikologis"); // NOI18N
@@ -5096,7 +5096,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KondisiPsikologis);
-        KondisiPsikologis.setBounds(196, 2150, 90, 23);
+        KondisiPsikologis.setBounds(196, 2150, 80, 23);
 
         KetKondisiPsikologis.setFocusTraversalPolicyProvider(true);
         KetKondisiPsikologis.setName("KetKondisiPsikologis"); // NOI18N
@@ -5106,12 +5106,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetKondisiPsikologis);
-        KetKondisiPsikologis.setBounds(290, 2150, 150, 23);
+        KetKondisiPsikologis.setBounds(279, 2150, 294, 23);
 
         jLabel339.setText("Menerima Kondisi Bayi :");
         jLabel339.setName("jLabel339"); // NOI18N
         FormInput.add(jLabel339);
-        jLabel339.setBounds(444, 2150, 125, 23);
+        jLabel339.setBounds(603, 2150, 127, 23);
 
         MenerimaKondisi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Menerima", "Belum Menerima" }));
         MenerimaKondisi.setName("MenerimaKondisi"); // NOI18N
@@ -5121,7 +5121,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(MenerimaKondisi);
-        MenerimaKondisi.setBounds(573, 2150, 281, 23);
+        MenerimaKondisi.setBounds(734, 2150, 120, 23);
 
         jLabel340.setText(":");
         jLabel340.setName("jLabel340"); // NOI18N
@@ -5132,7 +5132,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel341.setText("Kontak/Bonding Ibu-Bayi");
         jLabel341.setName("jLabel341"); // NOI18N
         FormInput.add(jLabel341);
-        jLabel341.setBounds(44, 2180, 123, 23);
+        jLabel341.setBounds(44, 2180, 137, 23);
 
         Bonding.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Sudah", "Belum", "Tidak Memungkinkan" }));
         Bonding.setName("Bonding"); // NOI18N
@@ -5142,12 +5142,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Bonding);
-        Bonding.setBounds(177, 2180, 130, 23);
+        Bonding.setBounds(177, 2180, 145, 23);
 
         jLabel342.setText("Ibu Dirawat Di :");
         jLabel342.setName("jLabel342"); // NOI18N
         FormInput.add(jLabel342);
-        jLabel342.setBounds(311, 2180, 86, 23);
+        jLabel342.setBounds(358, 2180, 88, 23);
 
         IbuDirawat.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "RS Ini", "RS Lain", "Tidak Dirawat" }));
         IbuDirawat.setName("IbuDirawat"); // NOI18N
@@ -5157,12 +5157,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(IbuDirawat);
-        IbuDirawat.setBounds(401, 2180, 100, 23);
+        IbuDirawat.setBounds(450, 2180, 110, 23);
 
         jLabel343.setText("Hubungan Keluarga :");
         jLabel343.setName("jLabel343"); // NOI18N
         FormInput.add(jLabel343);
-        jLabel343.setBounds(505, 2180, 111, 23);
+        jLabel343.setBounds(596, 2180, 113, 23);
 
         HubunganKeluarga.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Baik", "Tidak Baik" }));
         HubunganKeluarga.setName("HubunganKeluarga"); // NOI18N
@@ -5172,7 +5172,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(HubunganKeluarga);
-        HubunganKeluarga.setBounds(620, 2180, 234, 23);
+        HubunganKeluarga.setBounds(713, 2180, 90, 23);
 
         jLabel344.setText(":");
         jLabel344.setName("jLabel344"); // NOI18N
@@ -5183,18 +5183,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel345.setText("Agama");
         jLabel345.setName("jLabel345"); // NOI18N
         FormInput.add(jLabel345);
-        jLabel345.setBounds(44, 2210, 35, 23);
+        jLabel345.setBounds(44, 2210, 49, 23);
 
         Agama.setEditable(false);
         Agama.setHighlighter(null);
         Agama.setName("Agama"); // NOI18N
         FormInput.add(Agama);
-        Agama.setBounds(89, 2210, 120, 23);
+        Agama.setBounds(89, 2210, 192, 23);
 
         jLabel346.setText("Kebutuhan Spiritual :");
         jLabel346.setName("jLabel346"); // NOI18N
         FormInput.add(jLabel346);
-        jLabel346.setBounds(213, 2210, 110, 23);
+        jLabel346.setBounds(311, 2210, 112, 23);
 
         KebutuhanSpiritual.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "Ada" }));
         KebutuhanSpiritual.setName("KebutuhanSpiritual"); // NOI18N
@@ -5204,7 +5204,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KebutuhanSpiritual);
-        KebutuhanSpiritual.setBounds(327, 2210, 90, 23);
+        KebutuhanSpiritual.setBounds(427, 2210, 90, 23);
 
         KetKebutuhanSpiritual.setFocusTraversalPolicyProvider(true);
         KetKebutuhanSpiritual.setName("KetKebutuhanSpiritual"); // NOI18N
@@ -5214,7 +5214,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetKebutuhanSpiritual);
-        KetKebutuhanSpiritual.setBounds(421, 2210, 433, 23);
+        KetKebutuhanSpiritual.setBounds(520, 2210, 334, 23);
 
         jLabel347.setText(":");
         jLabel347.setName("jLabel347"); // NOI18N
@@ -5225,7 +5225,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel348.setText("Nilai/Kepercayaan Perawatan");
         jLabel348.setName("jLabel348"); // NOI18N
         FormInput.add(jLabel348);
-        jLabel348.setBounds(44, 2240, 143, 23);
+        jLabel348.setBounds(44, 2240, 158, 23);
 
         NilaiKepercayaan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Ada", "Ada" }));
         NilaiKepercayaan.setName("NilaiKepercayaan"); // NOI18N
@@ -5245,7 +5245,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetNilaiKepercayaan);
-        KetNilaiKepercayaan.setBounds(291, 2240, 563, 23);
+        KetNilaiKepercayaan.setBounds(290, 2240, 564, 23);
 
         jLabel349.setText(":");
         jLabel349.setName("jLabel349"); // NOI18N
@@ -5256,29 +5256,29 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel350.setText("Pekerjaan Penanggung Jawab");
         jLabel350.setName("jLabel350"); // NOI18N
         FormInput.add(jLabel350);
-        jLabel350.setBounds(44, 2270, 148, 23);
+        jLabel350.setBounds(44, 2270, 162, 23);
 
         Pekerjaan.setEditable(false);
         Pekerjaan.setHighlighter(null);
         Pekerjaan.setName("Pekerjaan"); // NOI18N
         FormInput.add(Pekerjaan);
-        Pekerjaan.setBounds(202, 2270, 140, 23);
+        Pekerjaan.setBounds(202, 2270, 120, 23);
 
         jLabel351.setText("Cara Bayar :");
         jLabel351.setName("jLabel351"); // NOI18N
         FormInput.add(jLabel351);
-        jLabel351.setBounds(346, 2270, 68, 23);
+        jLabel351.setBounds(350, 2270, 70, 23);
 
         CaraBayar.setEditable(false);
         CaraBayar.setHighlighter(null);
         CaraBayar.setName("CaraBayar"); // NOI18N
         FormInput.add(CaraBayar);
-        CaraBayar.setBounds(418, 2270, 140, 23);
+        CaraBayar.setBounds(424, 2270, 120, 23);
 
         jLabel352.setText("Kendala Biaya :");
         jLabel352.setName("jLabel352"); // NOI18N
         FormInput.add(jLabel352);
-        jLabel352.setBounds(562, 2270, 83, 23);
+        jLabel352.setBounds(572, 2270, 85, 23);
 
         KendalaBiaya.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         KendalaBiaya.setName("KendalaBiaya"); // NOI18N
@@ -5288,7 +5288,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KendalaBiaya);
-        KendalaBiaya.setBounds(649, 2270, 70, 23);
+        KendalaBiaya.setBounds(661, 2270, 70, 23);
 
         KetKendalaBiaya.setFocusTraversalPolicyProvider(true);
         KetKendalaBiaya.setName("KetKendalaBiaya"); // NOI18N
@@ -5298,7 +5298,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetKendalaBiaya);
-        KetKendalaBiaya.setBounds(723, 2270, 131, 23);
+        KetKendalaBiaya.setBounds(734, 2270, 120, 23);
 
         jSeparator9.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator9.setForeground(new java.awt.Color(239, 244, 234));
@@ -5322,7 +5322,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel355.setText("Laboratorium");
         jLabel355.setName("jLabel355"); // NOI18N
         FormInput.add(jLabel355);
-        jLabel355.setBounds(44, 2320, 67, 23);
+        jLabel355.setBounds(44, 2320, 81, 23);
 
         scrollPane1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
         scrollPane1.setName("scrollPane1"); // NOI18N
@@ -5350,7 +5350,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel357.setText("Radiologi");
         jLabel357.setName("jLabel357"); // NOI18N
         FormInput.add(jLabel357);
-        jLabel357.setBounds(44, 2370, 46, 23);
+        jLabel357.setBounds(44, 2370, 60, 23);
 
         scrollPane2.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
         scrollPane2.setName("scrollPane2"); // NOI18N
@@ -5391,7 +5391,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel360.setText("Bahasa Sehari-hari");
         jLabel360.setName("jLabel360"); // NOI18N
         FormInput.add(jLabel360);
-        jLabel360.setBounds(44, 2440, 93, 23);
+        jLabel360.setBounds(44, 2440, 107, 23);
 
         Bahasa.setEditable(false);
         Bahasa.setHighlighter(null);
@@ -5402,7 +5402,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel361.setText("Perlu Penerjemah :");
         jLabel361.setName("jLabel361"); // NOI18N
         FormInput.add(jLabel361);
-        jLabel361.setBounds(271, 2440, 129, 23);
+        jLabel361.setBounds(291, 2440, 103, 23);
 
         Penerjemah.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         Penerjemah.setName("Penerjemah"); // NOI18N
@@ -5412,7 +5412,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(Penerjemah);
-        Penerjemah.setBounds(404, 2440, 70, 23);
+        Penerjemah.setBounds(398, 2440, 70, 23);
 
         KetPenerjemah.setFocusTraversalPolicyProvider(true);
         KetPenerjemah.setName("KetPenerjemah"); // NOI18N
@@ -5422,12 +5422,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetPenerjemah);
-        KetPenerjemah.setBounds(478, 2440, 120, 23);
+        KetPenerjemah.setBounds(471, 2440, 120, 23);
 
         jLabel362.setText("Pendidikan Orang Tua :");
         jLabel362.setName("jLabel362"); // NOI18N
         FormInput.add(jLabel362);
-        jLabel362.setBounds(602, 2440, 150, 23);
+        jLabel362.setBounds(615, 2440, 125, 23);
 
         PendidikanOrangTua.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "-", "SD", "SMP", "SLTA", "Akademi/PT", "Pasca Sarjana" }));
         PendidikanOrangTua.setName("PendidikanOrangTua"); // NOI18N
@@ -5437,7 +5437,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(PendidikanOrangTua);
-        PendidikanOrangTua.setBounds(756, 2440, 98, 23);
+        PendidikanOrangTua.setBounds(744, 2440, 110, 23);
 
         jLabel363.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel363.setText("Hambatan Edukasi :");
@@ -5449,7 +5449,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel364.setText("Bahasa");
         jLabel364.setName("jLabel364"); // NOI18N
         FormInput.add(jLabel364);
-        jLabel364.setBounds(99, 2490, 37, 23);
+        jLabel364.setBounds(99, 2490, 51, 23);
 
         HambatanBahasa.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanBahasa.setName("HambatanBahasa"); // NOI18N
@@ -5464,7 +5464,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel365.setText("Cemas :");
         jLabel365.setName("jLabel365"); // NOI18N
         FormInput.add(jLabel365);
-        jLabel365.setBounds(220, 2490, 67, 23);
+        jLabel365.setBounds(237, 2490, 50, 23);
 
         HambatanCemas.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanCemas.setName("HambatanCemas"); // NOI18N
@@ -5479,7 +5479,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel366.setText("Kognitif :");
         jLabel366.setName("jLabel366"); // NOI18N
         FormInput.add(jLabel366);
-        jLabel366.setBounds(365, 2490, 71, 23);
+        jLabel366.setBounds(382, 2490, 54, 23);
 
         HambatanKognitif.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanKognitif.setName("HambatanKognitif"); // NOI18N
@@ -5494,7 +5494,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel367.setText("Pendengaran :");
         jLabel367.setName("jLabel367"); // NOI18N
         FormInput.add(jLabel367);
-        jLabel367.setBounds(514, 2490, 98, 23);
+        jLabel367.setBounds(531, 2490, 81, 23);
 
         HambatanPendengaran.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanPendengaran.setName("HambatanPendengaran"); // NOI18N
@@ -5509,7 +5509,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel368.setText("Penglihatan :");
         jLabel368.setName("jLabel368"); // NOI18N
         FormInput.add(jLabel368);
-        jLabel368.setBounds(690, 2490, 90, 23);
+        jLabel368.setBounds(706, 2490, 74, 23);
 
         HambatanPenglihatan.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanPenglihatan.setName("HambatanPenglihatan"); // NOI18N
@@ -5525,7 +5525,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel369.setText("Emosi");
         jLabel369.setName("jLabel369"); // NOI18N
         FormInput.add(jLabel369);
-        jLabel369.setBounds(99, 2520, 31, 23);
+        jLabel369.setBounds(99, 2520, 45, 23);
 
         HambatanEmosi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanEmosi.setName("HambatanEmosi"); // NOI18N
@@ -5540,7 +5540,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel370.setText("Buta Huruf :");
         jLabel370.setName("jLabel370"); // NOI18N
         FormInput.add(jLabel370);
-        jLabel370.setBounds(214, 2520, 68, 23);
+        jLabel370.setBounds(240, 2520, 70, 23);
 
         HambatanButaHuruf.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanButaHuruf.setName("HambatanButaHuruf"); // NOI18N
@@ -5550,12 +5550,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(HambatanButaHuruf);
-        HambatanButaHuruf.setBounds(286, 2520, 70, 23);
+        HambatanButaHuruf.setBounds(314, 2520, 70, 23);
 
         jLabel371.setText("Budaya/Spiritual/Agama :");
         jLabel371.setName("jLabel371"); // NOI18N
         FormInput.add(jLabel371);
-        jLabel371.setBounds(360, 2520, 132, 23);
+        jLabel371.setBounds(414, 2520, 134, 23);
 
         HambatanBudaya.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         HambatanBudaya.setName("HambatanBudaya"); // NOI18N
@@ -5565,12 +5565,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(HambatanBudaya);
-        HambatanBudaya.setBounds(496, 2520, 70, 23);
+        HambatanBudaya.setBounds(552, 2520, 70, 23);
 
         jLabel372.setText("Lain-lain :");
         jLabel372.setName("jLabel372"); // NOI18N
         FormInput.add(jLabel372);
-        jLabel372.setBounds(570, 2520, 56, 23);
+        jLabel372.setBounds(652, 2520, 58, 23);
 
         KetHambatan.setFocusTraversalPolicyProvider(true);
         KetHambatan.setName("KetHambatan"); // NOI18N
@@ -5580,7 +5580,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetHambatan);
-        KetHambatan.setBounds(630, 2520, 224, 23);
+        KetHambatan.setBounds(714, 2520, 140, 23);
 
         jLabel373.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel373.setText("Cara Belajar Yang Disukai :");
@@ -5592,7 +5592,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel374.setText("Menulis");
         jLabel374.setName("jLabel374"); // NOI18N
         FormInput.add(jLabel374);
-        jLabel374.setBounds(99, 2570, 38, 23);
+        jLabel374.setBounds(99, 2570, 53, 23);
 
         BelajarMenulis.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         BelajarMenulis.setName("BelajarMenulis"); // NOI18N
@@ -5607,7 +5607,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel375.setText("Diskusi :");
         jLabel375.setName("jLabel375"); // NOI18N
         FormInput.add(jLabel375);
-        jLabel375.setBounds(221, 2570, 230, 23);
+        jLabel375.setBounds(253, 2570, 51, 23);
 
         BelajarDiskusi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         BelajarDiskusi.setName("BelajarDiskusi"); // NOI18N
@@ -5617,12 +5617,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BelajarDiskusi);
-        BelajarDiskusi.setBounds(455, 2570, 70, 23);
+        BelajarDiskusi.setBounds(308, 2570, 70, 23);
 
         jLabel376.setText("Mendengar :");
         jLabel376.setName("jLabel376"); // NOI18N
         FormInput.add(jLabel376);
-        jLabel376.setBounds(529, 2570, 251, 23);
+        jLabel376.setBounds(414, 2570, 72, 23);
 
         BelajarMendengar.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         BelajarMendengar.setName("BelajarMendengar"); // NOI18N
@@ -5632,13 +5632,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BelajarMendengar);
-        BelajarMendengar.setBounds(784, 2570, 70, 23);
+        BelajarMendengar.setBounds(490, 2570, 70, 23);
 
         jLabel377.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel377.setText("Demonstrasi");
         jLabel377.setName("jLabel377"); // NOI18N
         FormInput.add(jLabel377);
-        jLabel377.setBounds(99, 2600, 62, 23);
+        jLabel377.setBounds(99, 2600, 76, 23);
 
         BelajarDemonstrasi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         BelajarDemonstrasi.setName("BelajarDemonstrasi"); // NOI18N
@@ -5653,7 +5653,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel378.setText("Membaca :");
         jLabel378.setName("jLabel378"); // NOI18N
         FormInput.add(jLabel378);
-        jLabel378.setBounds(245, 2600, 222, 23);
+        jLabel378.setBounds(277, 2600, 64, 23);
 
         BelajarMembaca.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         BelajarMembaca.setName("BelajarMembaca"); // NOI18N
@@ -5663,12 +5663,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BelajarMembaca);
-        BelajarMembaca.setBounds(471, 2600, 70, 23);
+        BelajarMembaca.setBounds(345, 2600, 70, 23);
 
         jLabel379.setText("Audio/Visual :");
         jLabel379.setName("jLabel379"); // NOI18N
         FormInput.add(jLabel379);
-        jLabel379.setBounds(545, 2600, 235, 23);
+        jLabel379.setBounds(451, 2600, 77, 23);
 
         BelajarAudioVisual.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         BelajarAudioVisual.setName("BelajarAudioVisual"); // NOI18N
@@ -5678,7 +5678,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(BelajarAudioVisual);
-        BelajarAudioVisual.setBounds(784, 2600, 70, 23);
+        BelajarAudioVisual.setBounds(532, 2600, 70, 23);
 
         jLabel380.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel380.setText("Informasi Yang Diperlukan :");
@@ -5690,7 +5690,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel381.setText("Kondisi/Penyakit Bayi");
         jLabel381.setName("jLabel381"); // NOI18N
         FormInput.add(jLabel381);
-        jLabel381.setBounds(99, 2650, 105, 23);
+        jLabel381.setBounds(99, 2650, 119, 23);
 
         InfoKondisiBayi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         InfoKondisiBayi.setName("InfoKondisiBayi"); // NOI18N
@@ -5705,7 +5705,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel382.setText("Pemberian ASI/ASI Perah :");
         jLabel382.setName("jLabel382"); // NOI18N
         FormInput.add(jLabel382);
-        jLabel382.setBounds(288, 2650, 202, 23);
+        jLabel382.setBounds(320, 2650, 141, 23);
 
         InfoASI.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         InfoASI.setName("InfoASI"); // NOI18N
@@ -5715,12 +5715,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(InfoASI);
-        InfoASI.setBounds(494, 2650, 70, 23);
+        InfoASI.setBounds(465, 2650, 70, 23);
 
         jLabel383.setText("Perawatan Metode Kanguru :");
         jLabel383.setName("jLabel383"); // NOI18N
         FormInput.add(jLabel383);
-        jLabel383.setBounds(568, 2650, 212, 23);
+        jLabel383.setBounds(571, 2650, 152, 23);
 
         InfoPMK.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         InfoPMK.setName("InfoPMK"); // NOI18N
@@ -5730,13 +5730,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(InfoPMK);
-        InfoPMK.setBounds(784, 2650, 70, 23);
+        InfoPMK.setBounds(727, 2650, 70, 23);
 
         jLabel384.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel384.setText("Perawatan Tali Pusat");
         jLabel384.setName("jLabel384"); // NOI18N
         FormInput.add(jLabel384);
-        jLabel384.setBounds(99, 2680, 104, 23);
+        jLabel384.setBounds(99, 2680, 118, 23);
 
         InfoTaliPusat.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         InfoTaliPusat.setName("InfoTaliPusat"); // NOI18N
@@ -5751,7 +5751,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel385.setText("Pencegahan Infeksi/Cuci Tangan :");
         jLabel385.setName("jLabel385"); // NOI18N
         FormInput.add(jLabel385);
-        jLabel385.setBounds(287, 2680, 493, 23);
+        jLabel385.setBounds(319, 2680, 177, 23);
 
         InfoInfeksi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         InfoInfeksi.setName("InfoInfeksi"); // NOI18N
@@ -5761,13 +5761,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(InfoInfeksi);
-        InfoInfeksi.setBounds(784, 2680, 70, 23);
+        InfoInfeksi.setBounds(500, 2680, 70, 23);
 
         jLabel386.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel386.setText("Tanda Bahaya Bayi Baru Lahir");
         jLabel386.setName("jLabel386"); // NOI18N
         FormInput.add(jLabel386);
-        jLabel386.setBounds(99, 2710, 148, 23);
+        jLabel386.setBounds(99, 2710, 162, 23);
 
         InfoTandaBahaya.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         InfoTandaBahaya.setName("InfoTandaBahaya"); // NOI18N
@@ -5782,7 +5782,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel387.setText("Lain-lain :");
         jLabel387.setName("jLabel387"); // NOI18N
         FormInput.add(jLabel387);
-        jLabel387.setBounds(331, 2710, 56, 23);
+        jLabel387.setBounds(357, 2710, 58, 23);
 
         KetInfoLainnya.setFocusTraversalPolicyProvider(true);
         KetInfoLainnya.setName("KetInfoLainnya"); // NOI18N
@@ -5792,7 +5792,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetInfoLainnya);
-        KetInfoLainnya.setBounds(391, 2710, 463, 23);
+        KetInfoLainnya.setBounds(419, 2710, 435, 23);
 
         jSeparator11.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator11.setForeground(new java.awt.Color(239, 244, 234));
@@ -5816,7 +5816,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel390.setText("Risiko Jatuh");
         jLabel390.setName("jLabel390"); // NOI18N
         FormInput.add(jLabel390);
-        jLabel390.setBounds(44, 2760, 60, 23);
+        jLabel390.setBounds(44, 2760, 74, 23);
 
         jLabel391.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel391.setText("Semua neonatus dikategorikan berisiko jatuh, lakukan pencegahan berikut");
@@ -5834,7 +5834,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel393.setText("Pintu/Jendela Inkubator Tertutup & Terkunci");
         jLabel393.setName("jLabel393"); // NOI18N
         FormInput.add(jLabel393);
-        jLabel393.setBounds(99, 2810, 219, 23);
+        jLabel393.setBounds(99, 2810, 233, 23);
 
         JatuhInkubator.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         JatuhInkubator.setName("JatuhInkubator"); // NOI18N
@@ -5849,7 +5849,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel394.setText("Pagar Box Bayi Terpasang :");
         jLabel394.setName("jLabel394"); // NOI18N
         FormInput.add(jLabel394);
-        jLabel394.setBounds(402, 2810, 378, 23);
+        jLabel394.setBounds(434, 2810, 144, 23);
 
         JatuhPagarBox.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         JatuhPagarBox.setName("JatuhPagarBox"); // NOI18N
@@ -5859,13 +5859,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(JatuhPagarBox);
-        JatuhPagarBox.setBounds(784, 2810, 70, 23);
+        JatuhPagarBox.setBounds(582, 2810, 70, 23);
 
         jLabel395.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel395.setText("Bayi Tidak Ditinggal Saat Inkubator/Box Terbuka");
         jLabel395.setName("jLabel395"); // NOI18N
         FormInput.add(jLabel395);
-        jLabel395.setBounds(99, 2840, 239, 23);
+        jLabel395.setBounds(99, 2840, 253, 23);
 
         JatuhTidakDitinggal.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         JatuhTidakDitinggal.setName("JatuhTidakDitinggal"); // NOI18N
@@ -5880,7 +5880,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel396.setText("Gelang Identitas & Penanda Risiko Jatuh :");
         jLabel396.setName("jLabel396"); // NOI18N
         FormInput.add(jLabel396);
-        jLabel396.setBounds(422, 2840, 358, 23);
+        jLabel396.setBounds(454, 2840, 215, 23);
 
         JatuhGelang.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         JatuhGelang.setName("JatuhGelang"); // NOI18N
@@ -5890,13 +5890,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(JatuhGelang);
-        JatuhGelang.setBounds(784, 2840, 70, 23);
+        JatuhGelang.setBounds(673, 2840, 70, 23);
 
         jLabel397.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel397.setText("Edukasi Orang Tua Pencegahan Jatuh");
         jLabel397.setName("jLabel397"); // NOI18N
         FormInput.add(jLabel397);
-        jLabel397.setBounds(99, 2870, 186, 23);
+        jLabel397.setBounds(99, 2870, 200, 23);
 
         JatuhEdukasi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         JatuhEdukasi.setName("JatuhEdukasi"); // NOI18N
@@ -5911,7 +5911,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel398.setText("Lain-lain :");
         jLabel398.setName("jLabel398"); // NOI18N
         FormInput.add(jLabel398);
-        jLabel398.setBounds(369, 2870, 56, 23);
+        jLabel398.setBounds(395, 2870, 58, 23);
 
         KetJatuh.setFocusTraversalPolicyProvider(true);
         KetJatuh.setName("KetJatuh"); // NOI18N
@@ -5921,7 +5921,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(KetJatuh);
-        KetJatuh.setBounds(429, 2870, 425, 23);
+        KetJatuh.setBounds(457, 2870, 397, 23);
 
         jSeparator12.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator12.setForeground(new java.awt.Color(239, 244, 234));
@@ -5965,19 +5965,19 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel402.setText("Nilai :");
         jLabel402.setName("jLabel402"); // NOI18N
         FormInput.add(jLabel402);
-        jLabel402.setBounds(374, 2920, 36, 23);
+        jLabel402.setBounds(406, 2920, 38, 23);
 
         NilaiGZ1.setEditable(false);
         NilaiGZ1.setHighlighter(null);
         NilaiGZ1.setName("NilaiGZ1"); // NOI18N
         FormInput.add(NilaiGZ1);
-        NilaiGZ1.setBounds(414, 2920, 40, 23);
+        NilaiGZ1.setBounds(448, 2920, 40, 23);
 
         jLabel403.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel403.setText("BB lahir < 2500 g atau usia gestasi < 37 minggu");
         jLabel403.setName("jLabel403"); // NOI18N
         FormInput.add(jLabel403);
-        jLabel403.setBounds(458, 2920, 243, 23);
+        jLabel403.setBounds(500, 2920, 241, 23);
 
         jLabel404.setText(":");
         jLabel404.setName("jLabel404"); // NOI18N
@@ -6008,19 +6008,19 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel406.setText("Nilai :");
         jLabel406.setName("jLabel406"); // NOI18N
         FormInput.add(jLabel406);
-        jLabel406.setBounds(374, 2950, 36, 23);
+        jLabel406.setBounds(406, 2950, 38, 23);
 
         NilaiGZ2.setEditable(false);
         NilaiGZ2.setHighlighter(null);
         NilaiGZ2.setName("NilaiGZ2"); // NOI18N
         FormInput.add(NilaiGZ2);
-        NilaiGZ2.setBounds(414, 2950, 40, 23);
+        NilaiGZ2.setBounds(448, 2950, 40, 23);
 
         jLabel407.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel407.setText("Puasa/enteral belum penuh > 3 hari atau perlu parenteral");
         jLabel407.setName("jLabel407"); // NOI18N
         FormInput.add(jLabel407);
-        jLabel407.setBounds(458, 2950, 288, 23);
+        jLabel407.setBounds(500, 2950, 286, 23);
 
         jLabel408.setText(":");
         jLabel408.setName("jLabel408"); // NOI18N
@@ -6051,19 +6051,19 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel410.setText("Nilai :");
         jLabel410.setName("jLabel410"); // NOI18N
         FormInput.add(jLabel410);
-        jLabel410.setBounds(374, 2980, 36, 23);
+        jLabel410.setBounds(406, 2980, 38, 23);
 
         NilaiGZ3.setEditable(false);
         NilaiGZ3.setHighlighter(null);
         NilaiGZ3.setName("NilaiGZ3"); // NOI18N
         FormInput.add(NilaiGZ3);
-        NilaiGZ3.setBounds(414, 2980, 40, 23);
+        NilaiGZ3.setBounds(448, 2980, 40, 23);
 
         jLabel411.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel411.setText("Muntah, residu, distensi atau BB turun > 10% dari BB lahir");
         jLabel411.setName("jLabel411"); // NOI18N
         FormInput.add(jLabel411);
-        jLabel411.setBounds(458, 2980, 293, 23);
+        jLabel411.setBounds(500, 2980, 286, 23);
 
         jLabel412.setText(":");
         jLabel412.setName("jLabel412"); // NOI18N
@@ -6094,19 +6094,19 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel414.setText("Nilai :");
         jLabel414.setName("jLabel414"); // NOI18N
         FormInput.add(jLabel414);
-        jLabel414.setBounds(374, 3010, 36, 23);
+        jLabel414.setBounds(406, 3010, 38, 23);
 
         NilaiGZ4.setEditable(false);
         NilaiGZ4.setHighlighter(null);
         NilaiGZ4.setName("NilaiGZ4"); // NOI18N
         FormInput.add(NilaiGZ4);
-        NilaiGZ4.setBounds(414, 3010, 40, 23);
+        NilaiGZ4.setBounds(448, 3010, 40, 23);
 
         jLabel415.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel415.setText("Sepsis, NEC, PJB, kelainan saluran cerna, dll");
         jLabel415.setName("jLabel415"); // NOI18N
         FormInput.add(jLabel415);
-        jLabel415.setBounds(458, 3010, 221, 23);
+        jLabel415.setBounds(500, 3010, 219, 23);
 
         jLabel416.setText(":");
         jLabel416.setName("jLabel416"); // NOI18N
@@ -6128,13 +6128,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel418.setText("Kategori :");
         jLabel418.setName("jLabel418"); // NOI18N
         FormInput.add(jLabel418);
-        jLabel418.setBounds(344, 3040, 56, 23);
+        jLabel418.setBounds(370, 3040, 58, 23);
 
         KategoriGZ.setEditable(false);
         KategoriGZ.setHighlighter(null);
         KategoriGZ.setName("KategoriGZ"); // NOI18N
         FormInput.add(KategoriGZ);
-        KategoriGZ.setBounds(404, 3040, 450, 23);
+        KategoriGZ.setBounds(432, 3040, 422, 23);
 
         jLabel419.setText(":");
         jLabel419.setName("jLabel419"); // NOI18N
@@ -6145,7 +6145,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel420.setText("Diberitahukan Ke Gizi");
         jLabel420.setName("jLabel420"); // NOI18N
         FormInput.add(jLabel420);
-        jLabel420.setBounds(44, 3070, 106, 23);
+        jLabel420.setBounds(44, 3070, 120, 23);
 
         DiberitahukanGizi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         DiberitahukanGizi.setName("DiberitahukanGizi"); // NOI18N
@@ -6160,7 +6160,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel421.setText("Jam :");
         jLabel421.setName("jLabel421"); // NOI18N
         FormInput.add(jLabel421);
-        jLabel421.setBounds(234, 3070, 35, 23);
+        jLabel421.setBounds(266, 3070, 37, 23);
 
         JamDiberitahukanGizi.setFocusTraversalPolicyProvider(true);
         JamDiberitahukanGizi.setName("JamDiberitahukanGizi"); // NOI18N
@@ -6170,12 +6170,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(JamDiberitahukanGizi);
-        JamDiberitahukanGizi.setBounds(273, 3070, 50, 23);
+        JamDiberitahukanGizi.setBounds(307, 3070, 50, 23);
 
         jLabel422.setText("Dibaca & Diketahui Ahli Gizi :");
         jLabel422.setName("jLabel422"); // NOI18N
         FormInput.add(jLabel422);
-        jLabel422.setBounds(327, 3070, 150, 23);
+        jLabel422.setBounds(393, 3070, 152, 23);
 
         DibacaAhliGizi.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak", "Ya" }));
         DibacaAhliGizi.setName("DibacaAhliGizi"); // NOI18N
@@ -6185,12 +6185,12 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(DibacaAhliGizi);
-        DibacaAhliGizi.setBounds(481, 3070, 70, 23);
+        DibacaAhliGizi.setBounds(549, 3070, 70, 23);
 
         jLabel423.setText("Jam :");
         jLabel423.setName("jLabel423"); // NOI18N
         FormInput.add(jLabel423);
-        jLabel423.setBounds(555, 3070, 35, 23);
+        jLabel423.setBounds(655, 3070, 37, 23);
 
         JamDibacaAhliGizi.setFocusTraversalPolicyProvider(true);
         JamDibacaAhliGizi.setName("JamDibacaAhliGizi"); // NOI18N
@@ -6200,7 +6200,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(JamDibacaAhliGizi);
-        JamDibacaAhliGizi.setBounds(594, 3070, 50, 23);
+        JamDibacaAhliGizi.setBounds(696, 3070, 50, 23);
 
         jSeparator13.setBackground(new java.awt.Color(239, 244, 234));
         jSeparator13.setForeground(new java.awt.Color(239, 244, 234));
@@ -6224,7 +6224,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel426.setText("Alat Ukur Nyeri");
         jLabel426.setName("jLabel426"); // NOI18N
         FormInput.add(jLabel426);
-        jLabel426.setBounds(44, 3120, 75, 23);
+        jLabel426.setBounds(44, 3120, 89, 23);
 
         AlatUkurNyeri.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "NIPS", "PIPP-R", "N-PASS" }));
         AlatUkurNyeri.setName("AlatUkurNyeri"); // NOI18N
@@ -6239,13 +6239,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(AlatUkurNyeri);
-        AlatUkurNyeri.setBounds(129, 3120, 80, 23);
+        AlatUkurNyeri.setBounds(129, 3120, 75, 23);
 
         jLabel427.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel427.setText("NIPS untuk bayi cukup bulan, PIPP-R untuk bayi prematur, N-PASS untuk bayi terventilasi/tersedasi");
         jLabel427.setName("jLabel427"); // NOI18N
         FormInput.add(jLabel427);
-        jLabel427.setBounds(213, 3120, 490, 23);
+        jLabel427.setBounds(216, 3120, 488, 23);
 
         jLabel428.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel428.setText("NIPS (Neonatal Infant Pain Scale) :");
@@ -6277,18 +6277,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNP1);
-        SkalaNP1.setBounds(300, 3170, 330, 23);
+        SkalaNP1.setBounds(300, 3170, 295, 23);
 
         jLabel431.setText("Nilai :");
         jLabel431.setName("jLabel431"); // NOI18N
         FormInput.add(jLabel431);
-        jLabel431.setBounds(634, 3170, 36, 23);
+        jLabel431.setBounds(631, 3170, 38, 23);
 
         NilaiNP1.setEditable(false);
         NilaiNP1.setHighlighter(null);
         NilaiNP1.setName("NilaiNP1"); // NOI18N
         FormInput.add(NilaiNP1);
-        NilaiNP1.setBounds(674, 3170, 40, 23);
+        NilaiNP1.setBounds(673, 3170, 40, 23);
 
         jLabel432.setText(":");
         jLabel432.setName("jLabel432"); // NOI18N
@@ -6314,18 +6314,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNP2);
-        SkalaNP2.setBounds(300, 3200, 330, 23);
+        SkalaNP2.setBounds(300, 3200, 295, 23);
 
         jLabel434.setText("Nilai :");
         jLabel434.setName("jLabel434"); // NOI18N
         FormInput.add(jLabel434);
-        jLabel434.setBounds(634, 3200, 36, 23);
+        jLabel434.setBounds(631, 3200, 38, 23);
 
         NilaiNP2.setEditable(false);
         NilaiNP2.setHighlighter(null);
         NilaiNP2.setName("NilaiNP2"); // NOI18N
         FormInput.add(NilaiNP2);
-        NilaiNP2.setBounds(674, 3200, 40, 23);
+        NilaiNP2.setBounds(673, 3200, 40, 23);
 
         jLabel435.setText(":");
         jLabel435.setName("jLabel435"); // NOI18N
@@ -6351,18 +6351,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNP3);
-        SkalaNP3.setBounds(300, 3230, 330, 23);
+        SkalaNP3.setBounds(300, 3230, 295, 23);
 
         jLabel437.setText("Nilai :");
         jLabel437.setName("jLabel437"); // NOI18N
         FormInput.add(jLabel437);
-        jLabel437.setBounds(634, 3230, 36, 23);
+        jLabel437.setBounds(631, 3230, 38, 23);
 
         NilaiNP3.setEditable(false);
         NilaiNP3.setHighlighter(null);
         NilaiNP3.setName("NilaiNP3"); // NOI18N
         FormInput.add(NilaiNP3);
-        NilaiNP3.setBounds(674, 3230, 40, 23);
+        NilaiNP3.setBounds(673, 3230, 40, 23);
 
         jLabel438.setText(":");
         jLabel438.setName("jLabel438"); // NOI18N
@@ -6388,18 +6388,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNP4);
-        SkalaNP4.setBounds(300, 3260, 330, 23);
+        SkalaNP4.setBounds(300, 3260, 295, 23);
 
         jLabel440.setText("Nilai :");
         jLabel440.setName("jLabel440"); // NOI18N
         FormInput.add(jLabel440);
-        jLabel440.setBounds(634, 3260, 36, 23);
+        jLabel440.setBounds(631, 3260, 38, 23);
 
         NilaiNP4.setEditable(false);
         NilaiNP4.setHighlighter(null);
         NilaiNP4.setName("NilaiNP4"); // NOI18N
         FormInput.add(NilaiNP4);
-        NilaiNP4.setBounds(674, 3260, 40, 23);
+        NilaiNP4.setBounds(673, 3260, 40, 23);
 
         jLabel441.setText(":");
         jLabel441.setName("jLabel441"); // NOI18N
@@ -6425,18 +6425,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNP5);
-        SkalaNP5.setBounds(300, 3290, 330, 23);
+        SkalaNP5.setBounds(300, 3290, 295, 23);
 
         jLabel443.setText("Nilai :");
         jLabel443.setName("jLabel443"); // NOI18N
         FormInput.add(jLabel443);
-        jLabel443.setBounds(634, 3290, 36, 23);
+        jLabel443.setBounds(631, 3290, 38, 23);
 
         NilaiNP5.setEditable(false);
         NilaiNP5.setHighlighter(null);
         NilaiNP5.setName("NilaiNP5"); // NOI18N
         FormInput.add(NilaiNP5);
-        NilaiNP5.setBounds(674, 3290, 40, 23);
+        NilaiNP5.setBounds(673, 3290, 40, 23);
 
         jLabel444.setText(":");
         jLabel444.setName("jLabel444"); // NOI18N
@@ -6462,18 +6462,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNP6);
-        SkalaNP6.setBounds(300, 3320, 330, 23);
+        SkalaNP6.setBounds(300, 3320, 295, 23);
 
         jLabel446.setText("Nilai :");
         jLabel446.setName("jLabel446"); // NOI18N
         FormInput.add(jLabel446);
-        jLabel446.setBounds(634, 3320, 36, 23);
+        jLabel446.setBounds(631, 3320, 38, 23);
 
         NilaiNP6.setEditable(false);
         NilaiNP6.setHighlighter(null);
         NilaiNP6.setName("NilaiNP6"); // NOI18N
         FormInput.add(NilaiNP6);
-        NilaiNP6.setBounds(674, 3320, 40, 23);
+        NilaiNP6.setBounds(673, 3320, 40, 23);
 
         jLabel447.setText(":");
         jLabel447.setName("jLabel447"); // NOI18N
@@ -6495,13 +6495,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel449.setText("Kategori :");
         jLabel449.setName("jLabel449"); // NOI18N
         FormInput.add(jLabel449);
-        jLabel449.setBounds(344, 3350, 56, 23);
+        jLabel449.setBounds(370, 3350, 58, 23);
 
         KategoriNP.setEditable(false);
         KategoriNP.setHighlighter(null);
         KategoriNP.setName("KategoriNP"); // NOI18N
         FormInput.add(KategoriNP);
-        KategoriNP.setBounds(404, 3350, 450, 23);
+        KategoriNP.setBounds(432, 3350, 422, 23);
 
         jLabel450.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel450.setText("PIPP-R (Premature Infant Pain Profile Revised) :");
@@ -6533,18 +6533,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP1);
-        SkalaPP1.setBounds(300, 3400, 330, 23);
+        SkalaPP1.setBounds(300, 3400, 305, 23);
 
         jLabel453.setText("Nilai :");
         jLabel453.setName("jLabel453"); // NOI18N
         FormInput.add(jLabel453);
-        jLabel453.setBounds(634, 3400, 36, 23);
+        jLabel453.setBounds(641, 3400, 38, 23);
 
         NilaiPP1.setEditable(false);
         NilaiPP1.setHighlighter(null);
         NilaiPP1.setName("NilaiPP1"); // NOI18N
         FormInput.add(NilaiPP1);
-        NilaiPP1.setBounds(674, 3400, 40, 23);
+        NilaiPP1.setBounds(683, 3400, 40, 23);
 
         jLabel454.setText(":");
         jLabel454.setName("jLabel454"); // NOI18N
@@ -6570,18 +6570,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP2);
-        SkalaPP2.setBounds(300, 3430, 330, 23);
+        SkalaPP2.setBounds(300, 3430, 305, 23);
 
         jLabel456.setText("Nilai :");
         jLabel456.setName("jLabel456"); // NOI18N
         FormInput.add(jLabel456);
-        jLabel456.setBounds(634, 3430, 36, 23);
+        jLabel456.setBounds(641, 3430, 38, 23);
 
         NilaiPP2.setEditable(false);
         NilaiPP2.setHighlighter(null);
         NilaiPP2.setName("NilaiPP2"); // NOI18N
         FormInput.add(NilaiPP2);
-        NilaiPP2.setBounds(674, 3430, 40, 23);
+        NilaiPP2.setBounds(683, 3430, 40, 23);
 
         jLabel457.setText(":");
         jLabel457.setName("jLabel457"); // NOI18N
@@ -6607,18 +6607,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP3);
-        SkalaPP3.setBounds(300, 3460, 330, 23);
+        SkalaPP3.setBounds(300, 3460, 305, 23);
 
         jLabel459.setText("Nilai :");
         jLabel459.setName("jLabel459"); // NOI18N
         FormInput.add(jLabel459);
-        jLabel459.setBounds(634, 3460, 36, 23);
+        jLabel459.setBounds(641, 3460, 38, 23);
 
         NilaiPP3.setEditable(false);
         NilaiPP3.setHighlighter(null);
         NilaiPP3.setName("NilaiPP3"); // NOI18N
         FormInput.add(NilaiPP3);
-        NilaiPP3.setBounds(674, 3460, 40, 23);
+        NilaiPP3.setBounds(683, 3460, 40, 23);
 
         jLabel460.setText(":");
         jLabel460.setName("jLabel460"); // NOI18N
@@ -6644,18 +6644,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP4);
-        SkalaPP4.setBounds(300, 3490, 330, 23);
+        SkalaPP4.setBounds(300, 3490, 305, 23);
 
         jLabel462.setText("Nilai :");
         jLabel462.setName("jLabel462"); // NOI18N
         FormInput.add(jLabel462);
-        jLabel462.setBounds(634, 3490, 36, 23);
+        jLabel462.setBounds(641, 3490, 38, 23);
 
         NilaiPP4.setEditable(false);
         NilaiPP4.setHighlighter(null);
         NilaiPP4.setName("NilaiPP4"); // NOI18N
         FormInput.add(NilaiPP4);
-        NilaiPP4.setBounds(674, 3490, 40, 23);
+        NilaiPP4.setBounds(683, 3490, 40, 23);
 
         jLabel463.setText(":");
         jLabel463.setName("jLabel463"); // NOI18N
@@ -6681,18 +6681,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP5);
-        SkalaPP5.setBounds(300, 3520, 330, 23);
+        SkalaPP5.setBounds(300, 3520, 305, 23);
 
         jLabel465.setText("Nilai :");
         jLabel465.setName("jLabel465"); // NOI18N
         FormInput.add(jLabel465);
-        jLabel465.setBounds(634, 3520, 36, 23);
+        jLabel465.setBounds(641, 3520, 38, 23);
 
         NilaiPP5.setEditable(false);
         NilaiPP5.setHighlighter(null);
         NilaiPP5.setName("NilaiPP5"); // NOI18N
         FormInput.add(NilaiPP5);
-        NilaiPP5.setBounds(674, 3520, 40, 23);
+        NilaiPP5.setBounds(683, 3520, 40, 23);
 
         jLabel466.setText(":");
         jLabel466.setName("jLabel466"); // NOI18N
@@ -6718,18 +6718,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP6);
-        SkalaPP6.setBounds(300, 3550, 330, 23);
+        SkalaPP6.setBounds(300, 3550, 305, 23);
 
         jLabel468.setText("Nilai :");
         jLabel468.setName("jLabel468"); // NOI18N
         FormInput.add(jLabel468);
-        jLabel468.setBounds(634, 3550, 36, 23);
+        jLabel468.setBounds(641, 3550, 38, 23);
 
         NilaiPP6.setEditable(false);
         NilaiPP6.setHighlighter(null);
         NilaiPP6.setName("NilaiPP6"); // NOI18N
         FormInput.add(NilaiPP6);
-        NilaiPP6.setBounds(674, 3550, 40, 23);
+        NilaiPP6.setBounds(683, 3550, 40, 23);
 
         jLabel469.setText(":");
         jLabel469.setName("jLabel469"); // NOI18N
@@ -6755,18 +6755,18 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaPP7);
-        SkalaPP7.setBounds(300, 3580, 330, 23);
+        SkalaPP7.setBounds(300, 3580, 305, 23);
 
         jLabel471.setText("Nilai :");
         jLabel471.setName("jLabel471"); // NOI18N
         FormInput.add(jLabel471);
-        jLabel471.setBounds(634, 3580, 36, 23);
+        jLabel471.setBounds(641, 3580, 38, 23);
 
         NilaiPP7.setEditable(false);
         NilaiPP7.setHighlighter(null);
         NilaiPP7.setName("NilaiPP7"); // NOI18N
         FormInput.add(NilaiPP7);
-        NilaiPP7.setBounds(674, 3580, 40, 23);
+        NilaiPP7.setBounds(683, 3580, 40, 23);
 
         jLabel472.setText(":");
         jLabel472.setName("jLabel472"); // NOI18N
@@ -6788,13 +6788,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel474.setText("Kategori :");
         jLabel474.setName("jLabel474"); // NOI18N
         FormInput.add(jLabel474);
-        jLabel474.setBounds(344, 3610, 56, 23);
+        jLabel474.setBounds(370, 3610, 58, 23);
 
         KategoriPP.setEditable(false);
         KategoriPP.setHighlighter(null);
         KategoriPP.setName("KategoriPP"); // NOI18N
         FormInput.add(KategoriPP);
-        KategoriPP.setBounds(404, 3610, 450, 23);
+        KategoriPP.setBounds(432, 3610, 422, 23);
 
         jLabel475.setText(":");
         jLabel475.setName("jLabel475"); // NOI18N
@@ -6805,7 +6805,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel476.setText("Keterangan");
         jLabel476.setName("jLabel476"); // NOI18N
         FormInput.add(jLabel476);
-        jLabel476.setBounds(44, 3640, 58, 23);
+        jLabel476.setBounds(44, 3640, 72, 23);
 
         jLabel477.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel477.setText("Usia gestasi dan status perilaku hanya ditambahkan bila skor perubahan fisiologis dan wajah lebih dari 0");
@@ -6822,13 +6822,13 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel479.setText(":");
         jLabel479.setName("jLabel479"); // NOI18N
         FormInput.add(jLabel479);
-        jLabel479.setBounds(0, 3690, 296, 23);
+        jLabel479.setBounds(0, 3690, 258, 23);
 
         jLabel480.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel480.setText("Menangis/Rewel");
         jLabel480.setName("jLabel480"); // NOI18N
         FormInput.add(jLabel480);
-        jLabel480.setBounds(99, 3690, 197, 23);
+        jLabel480.setBounds(99, 3690, 159, 23);
 
         SkalaNS1.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Menangis Dengan Stimulus Nyeri", "Merintih/Menangis Minimal Dengan Stimulus Nyeri", "Menangis Sesuai, Tidak Rewel", "Rewel/Menangis Berkala, Dapat Ditenangkan", "Melengking/Menangis Tanpa Suara Terus Menerus, Tidak Dapat Ditenangkan" }));
         SkalaNS1.setName("SkalaNS1"); // NOI18N
@@ -6843,29 +6843,29 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNS1);
-        SkalaNS1.setBounds(300, 3690, 440, 23);
+        SkalaNS1.setBounds(262, 3690, 510, 23);
 
         jLabel481.setText("Nilai :");
         jLabel481.setName("jLabel481"); // NOI18N
         FormInput.add(jLabel481);
-        jLabel481.setBounds(744, 3690, 36, 23);
+        jLabel481.setBounds(772, 3690, 38, 23);
 
         NilaiNS1.setEditable(false);
         NilaiNS1.setHighlighter(null);
         NilaiNS1.setName("NilaiNS1"); // NOI18N
         FormInput.add(NilaiNS1);
-        NilaiNS1.setBounds(784, 3690, 40, 23);
+        NilaiNS1.setBounds(814, 3690, 40, 23);
 
         jLabel482.setText(":");
         jLabel482.setName("jLabel482"); // NOI18N
         FormInput.add(jLabel482);
-        jLabel482.setBounds(0, 3720, 296, 23);
+        jLabel482.setBounds(0, 3720, 258, 23);
 
         jLabel483.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel483.setText("Perilaku");
         jLabel483.setName("jLabel483"); // NOI18N
         FormInput.add(jLabel483);
-        jLabel483.setBounds(99, 3720, 197, 23);
+        jLabel483.setBounds(99, 3720, 159, 23);
 
         SkalaNS2.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tidak Terbangun Dengan Stimulus, Tanpa Gerakan Spontan", "Terbangun Minimal Dengan Stimulus, Sedikit Gerakan Spontan", "Sesuai Usia Gestasi", "Gelisah, Menggeliat, Sering Terbangun", "Melengkung, Menendang, Terus Terjaga/Tidak Bergerak (Tanpa Sedasi)" }));
         SkalaNS2.setName("SkalaNS2"); // NOI18N
@@ -6880,29 +6880,29 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNS2);
-        SkalaNS2.setBounds(300, 3720, 440, 23);
+        SkalaNS2.setBounds(262, 3720, 510, 23);
 
         jLabel484.setText("Nilai :");
         jLabel484.setName("jLabel484"); // NOI18N
         FormInput.add(jLabel484);
-        jLabel484.setBounds(744, 3720, 36, 23);
+        jLabel484.setBounds(772, 3720, 38, 23);
 
         NilaiNS2.setEditable(false);
         NilaiNS2.setHighlighter(null);
         NilaiNS2.setName("NilaiNS2"); // NOI18N
         FormInput.add(NilaiNS2);
-        NilaiNS2.setBounds(784, 3720, 40, 23);
+        NilaiNS2.setBounds(814, 3720, 40, 23);
 
         jLabel485.setText(":");
         jLabel485.setName("jLabel485"); // NOI18N
         FormInput.add(jLabel485);
-        jLabel485.setBounds(0, 3750, 296, 23);
+        jLabel485.setBounds(0, 3750, 258, 23);
 
         jLabel486.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel486.setText("Ekspresi Wajah");
         jLabel486.setName("jLabel486"); // NOI18N
         FormInput.add(jLabel486);
-        jLabel486.setBounds(99, 3750, 197, 23);
+        jLabel486.setBounds(99, 3750, 159, 23);
 
         SkalaNS3.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Mulut Lemas, Tanpa Ekspresi", "Ekspresi Minimal Dengan Stimulus", "Rileks, Sesuai", "Ekspresi Nyeri Sesekali", "Ekspresi Nyeri Terus Menerus" }));
         SkalaNS3.setName("SkalaNS3"); // NOI18N
@@ -6917,29 +6917,29 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNS3);
-        SkalaNS3.setBounds(300, 3750, 440, 23);
+        SkalaNS3.setBounds(262, 3750, 510, 23);
 
         jLabel487.setText("Nilai :");
         jLabel487.setName("jLabel487"); // NOI18N
         FormInput.add(jLabel487);
-        jLabel487.setBounds(744, 3750, 36, 23);
+        jLabel487.setBounds(772, 3750, 38, 23);
 
         NilaiNS3.setEditable(false);
         NilaiNS3.setHighlighter(null);
         NilaiNS3.setName("NilaiNS3"); // NOI18N
         FormInput.add(NilaiNS3);
-        NilaiNS3.setBounds(784, 3750, 40, 23);
+        NilaiNS3.setBounds(814, 3750, 40, 23);
 
         jLabel488.setText(":");
         jLabel488.setName("jLabel488"); // NOI18N
         FormInput.add(jLabel488);
-        jLabel488.setBounds(0, 3780, 296, 23);
+        jLabel488.setBounds(0, 3780, 258, 23);
 
         jLabel489.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel489.setText("Ekstremitas/Tonus");
         jLabel489.setName("jLabel489"); // NOI18N
         FormInput.add(jLabel489);
-        jLabel489.setBounds(99, 3780, 197, 23);
+        jLabel489.setBounds(99, 3780, 159, 23);
 
         SkalaNS4.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tanpa Refleks Genggam, Tonus Flaksid", "Refleks Genggam Lemah, Tonus Menurun", "Tangan Dan Kaki Rileks, Tonus Normal", "Jari Mengepal/Mengembang Sesekali, Tubuh Tidak Tegang", "Jari Mengepal/Mengembang Terus, Tubuh Tegang" }));
         SkalaNS4.setName("SkalaNS4"); // NOI18N
@@ -6954,29 +6954,29 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNS4);
-        SkalaNS4.setBounds(300, 3780, 440, 23);
+        SkalaNS4.setBounds(262, 3780, 510, 23);
 
         jLabel490.setText("Nilai :");
         jLabel490.setName("jLabel490"); // NOI18N
         FormInput.add(jLabel490);
-        jLabel490.setBounds(744, 3780, 36, 23);
+        jLabel490.setBounds(772, 3780, 38, 23);
 
         NilaiNS4.setEditable(false);
         NilaiNS4.setHighlighter(null);
         NilaiNS4.setName("NilaiNS4"); // NOI18N
         FormInput.add(NilaiNS4);
-        NilaiNS4.setBounds(784, 3780, 40, 23);
+        NilaiNS4.setBounds(814, 3780, 40, 23);
 
         jLabel491.setText(":");
         jLabel491.setName("jLabel491"); // NOI18N
         FormInput.add(jLabel491);
-        jLabel491.setBounds(0, 3810, 296, 23);
+        jLabel491.setBounds(0, 3810, 258, 23);
 
         jLabel492.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel492.setText("Tanda Vital (HR, RR, TD, SaO2)");
         jLabel492.setName("jLabel492"); // NOI18N
         FormInput.add(jLabel492);
-        jLabel492.setBounds(99, 3810, 197, 23);
+        jLabel492.setBounds(99, 3810, 170, 23);
 
         SkalaNS5.setModel(new javax.swing.DefaultComboBoxModel(new String[] { "Tanpa Variasi Dengan Stimulus, Hipoventilasi/Apnea", "Variasi < 10% Dari Baseline Dengan Stimulus", "Dalam Baseline/Normal Sesuai Usia Gestasi", "Naik 10 - 20% Dari Baseline, SaO2 76 - 85% Dengan Stimulus, Cepat Pulih", "Naik > 20% Dari Baseline, SaO2 <= 75% Dengan Stimulus, Lambat Pulih/Tidak Sinkron Ventilator" }));
         SkalaNS5.setName("SkalaNS5"); // NOI18N
@@ -6991,29 +6991,29 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNS5);
-        SkalaNS5.setBounds(300, 3810, 440, 23);
+        SkalaNS5.setBounds(262, 3810, 510, 23);
 
         jLabel493.setText("Nilai :");
         jLabel493.setName("jLabel493"); // NOI18N
         FormInput.add(jLabel493);
-        jLabel493.setBounds(744, 3810, 36, 23);
+        jLabel493.setBounds(772, 3810, 38, 23);
 
         NilaiNS5.setEditable(false);
         NilaiNS5.setHighlighter(null);
         NilaiNS5.setName("NilaiNS5"); // NOI18N
         FormInput.add(NilaiNS5);
-        NilaiNS5.setBounds(784, 3810, 40, 23);
+        NilaiNS5.setBounds(814, 3810, 40, 23);
 
         jLabel494.setText(":");
         jLabel494.setName("jLabel494"); // NOI18N
         FormInput.add(jLabel494);
-        jLabel494.setBounds(0, 3840, 296, 23);
+        jLabel494.setBounds(0, 3840, 258, 23);
 
         jLabel495.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel495.setText("Koreksi Prematur");
         jLabel495.setName("jLabel495"); // NOI18N
         FormInput.add(jLabel495);
-        jLabel495.setBounds(99, 3840, 197, 23);
+        jLabel495.setBounds(99, 3840, 159, 23);
 
         SkalaNS6.setModel(new javax.swing.DefaultComboBoxModel(new String[] { ">= 36 Minggu", "32 - 35 Minggu", "28 - 31 Minggu", "< 28 Minggu" }));
         SkalaNS6.setName("SkalaNS6"); // NOI18N
@@ -7028,74 +7028,74 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
             }
         });
         FormInput.add(SkalaNS6);
-        SkalaNS6.setBounds(300, 3840, 440, 23);
+        SkalaNS6.setBounds(262, 3840, 510, 23);
 
         jLabel496.setText("Nilai :");
         jLabel496.setName("jLabel496"); // NOI18N
         FormInput.add(jLabel496);
-        jLabel496.setBounds(744, 3840, 36, 23);
+        jLabel496.setBounds(772, 3840, 38, 23);
 
         NilaiNS6.setEditable(false);
         NilaiNS6.setHighlighter(null);
         NilaiNS6.setName("NilaiNS6"); // NOI18N
         FormInput.add(NilaiNS6);
-        NilaiNS6.setBounds(784, 3840, 40, 23);
+        NilaiNS6.setBounds(814, 3840, 40, 23);
 
         jLabel497.setText(":");
         jLabel497.setName("jLabel497"); // NOI18N
         FormInput.add(jLabel497);
-        jLabel497.setBounds(0, 3870, 296, 23);
+        jLabel497.setBounds(0, 3870, 258, 23);
 
         jLabel498.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel498.setText("Total Skor Nyeri");
         jLabel498.setName("jLabel498"); // NOI18N
         FormInput.add(jLabel498);
-        jLabel498.setBounds(99, 3870, 197, 23);
+        jLabel498.setBounds(99, 3870, 159, 23);
 
         TotalNyeriNS.setEditable(false);
         TotalNyeriNS.setHighlighter(null);
         TotalNyeriNS.setName("TotalNyeriNS"); // NOI18N
         FormInput.add(TotalNyeriNS);
-        TotalNyeriNS.setBounds(300, 3870, 40, 23);
+        TotalNyeriNS.setBounds(262, 3870, 40, 23);
 
         jLabel499.setText("Kategori :");
         jLabel499.setName("jLabel499"); // NOI18N
         FormInput.add(jLabel499);
-        jLabel499.setBounds(344, 3870, 56, 23);
+        jLabel499.setBounds(332, 3870, 58, 23);
 
         KategoriNS.setEditable(false);
         KategoriNS.setHighlighter(null);
         KategoriNS.setName("KategoriNS"); // NOI18N
         FormInput.add(KategoriNS);
-        KategoriNS.setBounds(404, 3870, 450, 23);
+        KategoriNS.setBounds(394, 3870, 460, 23);
 
         jLabel500.setText(":");
         jLabel500.setName("jLabel500"); // NOI18N
         FormInput.add(jLabel500);
-        jLabel500.setBounds(0, 3900, 296, 23);
+        jLabel500.setBounds(0, 3900, 258, 23);
 
         jLabel501.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
         jLabel501.setText("Total Skor Sedasi");
         jLabel501.setName("jLabel501"); // NOI18N
         FormInput.add(jLabel501);
-        jLabel501.setBounds(99, 3900, 197, 23);
+        jLabel501.setBounds(99, 3900, 159, 23);
 
         TotalSedasiNS.setEditable(false);
         TotalSedasiNS.setHighlighter(null);
         TotalSedasiNS.setName("TotalSedasiNS"); // NOI18N
         FormInput.add(TotalSedasiNS);
-        TotalSedasiNS.setBounds(300, 3900, 40, 23);
+        TotalSedasiNS.setBounds(262, 3900, 40, 23);
 
         jLabel502.setText("Kategori :");
         jLabel502.setName("jLabel502"); // NOI18N
         FormInput.add(jLabel502);
-        jLabel502.setBounds(344, 3900, 56, 23);
+        jLabel502.setBounds(332, 3900, 58, 23);
 
         KategoriSedasiNS.setEditable(false);
         KategoriSedasiNS.setHighlighter(null);
         KategoriSedasiNS.setName("KategoriSedasiNS"); // NOI18N
         FormInput.add(KategoriSedasiNS);
-        KategoriSedasiNS.setBounds(404, 3900, 450, 23);
+        KategoriSedasiNS.setBounds(394, 3900, 460, 23);
 
         jLabel503.setText(":");
         jLabel503.setName("jLabel503"); // NOI18N
@@ -7106,7 +7106,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel504.setText("Lokasi/Sumber Nyeri");
         jLabel504.setName("jLabel504"); // NOI18N
         FormInput.add(jLabel504);
-        jLabel504.setBounds(44, 3930, 102, 23);
+        jLabel504.setBounds(44, 3930, 116, 23);
 
         LokasiNyeri.setFocusTraversalPolicyProvider(true);
         LokasiNyeri.setName("LokasiNyeri"); // NOI18N
@@ -7127,7 +7127,7 @@ public final class RMPenilaianAwalKeperawatanIntensifNeonatus extends javax.swin
         jLabel506.setText("Tindakan Penanganan Nyeri");
         jLabel506.setName("jLabel506"); // NOI18N
         FormInput.add(jLabel506);
-        jLabel506.setBounds(44, 3960, 138, 23);
+        jLabel506.setBounds(44, 3960, 152, 23);
 
         TindakanNyeri.setFocusTraversalPolicyProvider(true);
         TindakanNyeri.setName("TindakanNyeri"); // NOI18N

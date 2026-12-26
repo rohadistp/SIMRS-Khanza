@@ -3969,6 +3969,7 @@ CREATE TABLE `bridging_sep` (
   `nmdpjplayanan` varchar(100) NOT NULL,
   PRIMARY KEY (`no_sep`),
   KEY `no_rawat` (`no_rawat`),
+  KEY `no_kartu` (`no_kartu`),
   CONSTRAINT `bridging_sep_ibfk_1` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
@@ -15026,6 +15027,7 @@ CREATE TABLE `kamar_inap` (
   KEY `ttl_biaya` (`ttl_biaya`),
   KEY `stts_pulang` (`stts_pulang`),
   KEY `trf_kamar` (`trf_kamar`),
+  KEY `tgl_masuk` (`tgl_masuk`),
   CONSTRAINT `kamar_inap_ibfk_2` FOREIGN KEY (`kd_kamar`) REFERENCES `kamar` (`kd_kamar`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `kamar_inap_ibfk_3` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -22253,6 +22255,7 @@ CREATE TABLE `pemeriksaan_ralan` (
   PRIMARY KEY (`no_rawat`,`tgl_perawatan`,`jam_rawat`),
   KEY `no_rawat` (`no_rawat`),
   KEY `nip` (`nip`),
+  KEY `tgl_perawatan` (`tgl_perawatan`),
   CONSTRAINT `pemeriksaan_ralan_ibfk_1` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `pemeriksaan_ralan_ibfk_2` FOREIGN KEY (`nip`) REFERENCES `pegawai` (`nik`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -32413,6 +32416,7 @@ CREATE TABLE `periksa_lab` (
   KEY `kd_jenis_prw` (`kd_jenis_prw`),
   KEY `kd_dokter` (`kd_dokter`),
   KEY `dokter_perujuk` (`dokter_perujuk`),
+  KEY `tgl_periksa` (`tgl_periksa`),
   CONSTRAINT `periksa_lab_ibfk_10` FOREIGN KEY (`nip`) REFERENCES `petugas` (`nip`) ON UPDATE CASCADE,
   CONSTRAINT `periksa_lab_ibfk_11` FOREIGN KEY (`kd_jenis_prw`) REFERENCES `jns_perawatan_lab` (`kd_jenis_prw`) ON UPDATE CASCADE,
   CONSTRAINT `periksa_lab_ibfk_12` FOREIGN KEY (`dokter_perujuk`) REFERENCES `dokter` (`kd_dokter`) ON UPDATE CASCADE,
@@ -32468,6 +32472,7 @@ CREATE TABLE `periksa_radiologi` (
   KEY `kd_jenis_prw` (`kd_jenis_prw`),
   KEY `kd_dokter` (`kd_dokter`),
   KEY `dokter_perujuk` (`dokter_perujuk`),
+  KEY `tgl_periksa` (`tgl_periksa`),
   CONSTRAINT `periksa_radiologi_ibfk_4` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON UPDATE CASCADE,
   CONSTRAINT `periksa_radiologi_ibfk_5` FOREIGN KEY (`nip`) REFERENCES `petugas` (`nip`) ON UPDATE CASCADE,
   CONSTRAINT `periksa_radiologi_ibfk_6` FOREIGN KEY (`kd_jenis_prw`) REFERENCES `jns_perawatan_radiologi` (`kd_jenis_prw`) ON UPDATE CASCADE,
@@ -32671,6 +32676,7 @@ CREATE TABLE `permintaan_lab` (
   PRIMARY KEY (`noorder`),
   KEY `dokter_perujuk` (`dokter_perujuk`),
   KEY `no_rawat` (`no_rawat`),
+  KEY `tgl_permintaan` (`tgl_permintaan`),
   CONSTRAINT `permintaan_lab_ibfk_2` FOREIGN KEY (`dokter_perujuk`) REFERENCES `dokter` (`kd_dokter`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `permintaan_lab_ibfk_3` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -33028,6 +33034,7 @@ CREATE TABLE `permintaan_radiologi` (
   PRIMARY KEY (`noorder`),
   KEY `dokter_perujuk` (`dokter_perujuk`),
   KEY `no_rawat` (`no_rawat`),
+  KEY `tgl_permintaan` (`tgl_permintaan`),
   CONSTRAINT `permintaan_radiologi_ibfk_1` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `permintaan_radiologi_ibfk_3` FOREIGN KEY (`dokter_perujuk`) REFERENCES `dokter` (`kd_dokter`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -34319,6 +34326,7 @@ CREATE TABLE `rawat_inap_drpr` (
   KEY `rawat_inap_drpr_ibfk_2` (`kd_jenis_prw`),
   KEY `rawat_inap_drpr_ibfk_3` (`kd_dokter`),
   KEY `rawat_inap_drpr_ibfk_4` (`nip`),
+  KEY `tgl_perawatan` (`tgl_perawatan`),
   CONSTRAINT `rawat_inap_drpr_ibfk_1` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON UPDATE CASCADE,
   CONSTRAINT `rawat_inap_drpr_ibfk_2` FOREIGN KEY (`kd_jenis_prw`) REFERENCES `jns_perawatan_inap` (`kd_jenis_prw`) ON UPDATE CASCADE,
   CONSTRAINT `rawat_inap_drpr_ibfk_3` FOREIGN KEY (`kd_dokter`) REFERENCES `dokter` (`kd_dokter`) ON UPDATE CASCADE,
@@ -34360,6 +34368,7 @@ CREATE TABLE `rawat_inap_pr` (
   KEY `kd_jenis_prw` (`kd_jenis_prw`),
   KEY `nip` (`nip`),
   KEY `biaya_rawat` (`biaya_rawat`),
+  KEY `tgl_perawatan` (`tgl_perawatan`),
   CONSTRAINT `rawat_inap_pr_ibfk_3` FOREIGN KEY (`nip`) REFERENCES `petugas` (`nip`) ON UPDATE CASCADE,
   CONSTRAINT `rawat_inap_pr_ibfk_6` FOREIGN KEY (`kd_jenis_prw`) REFERENCES `jns_perawatan_inap` (`kd_jenis_prw`) ON UPDATE CASCADE,
   CONSTRAINT `rawat_inap_pr_ibfk_7` FOREIGN KEY (`no_rawat`) REFERENCES `reg_periksa` (`no_rawat`) ON UPDATE CASCADE
@@ -34674,6 +34683,7 @@ CREATE TABLE `reg_periksa` (
   KEY `kd_dokter` (`kd_dokter`),
   KEY `status_bayar` (`status_bayar`),
   KEY `idx_reg_periksa_rawat_rkm` (`no_rawat`,`no_rkm_medis`,`kd_poli`,`kd_pj`),
+  KEY `tgl_registrasi` (`tgl_registrasi`),
   CONSTRAINT `reg_periksa_ibfk_3` FOREIGN KEY (`kd_poli`) REFERENCES `poliklinik` (`kd_poli`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `reg_periksa_ibfk_4` FOREIGN KEY (`kd_dokter`) REFERENCES `dokter` (`kd_dokter`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `reg_periksa_ibfk_6` FOREIGN KEY (`kd_pj`) REFERENCES `penjab` (`kd_pj`) ON UPDATE CASCADE,
@@ -45790,7 +45800,8 @@ CREATE TABLE `tagihan_sadewa` (
   `jumlah_bayar` double NOT NULL,
   `status` enum('Sudah','Belum') NOT NULL,
   `petugas` varchar(20) DEFAULT NULL,
-  PRIMARY KEY (`no_nota`)
+  PRIMARY KEY (`no_nota`),
+  KEY `tgl_bayar` (`tgl_bayar`)
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
@@ -51574,4 +51585,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-26 20:20:08
+-- Dump completed on 2026-12-26 21:22:23
