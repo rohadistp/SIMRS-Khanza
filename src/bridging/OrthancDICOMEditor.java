@@ -10,6 +10,8 @@ package bridging;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import fungsi.akses;
 import fungsi.koneksiDB;
 import fungsi.validasi;
@@ -69,7 +71,10 @@ import javax.swing.table.DefaultTableModel;
 public class OrthancDICOMEditor extends javax.swing.JDialog {
     private static final int GESER=1,ZOOM=2,WL=3,KACA=4,PILIH=5,PROBE=6,GARIS=7,SUDUT=8,COBB=9,KOTAK=10,ELIPS=11,TEKS=12,PANAH=13,PENANDA=14,CROP=15,KALIBRASI=16;
     private static final int PUTARKANAN=1,PUTARKIRI=2,FLIPH=3,FLIPV=4,POTONG=5;
-    private static final long BATASMEMORI=40000000L;
+    private static final long BATASMEMORI=16000000L;
+    private static final Color WARNAAKTIF=new Color(150,200,245),WARNATOMBOL=new Color(240,245,240),WARNAPILIH=new Color(255,90,40),WARNAROI=new Color(0,230,255),WARNAGARIS=new Color(255,220,0),WARNABAYANG=new Color(0,0,0,170),WARNAINFO=new Color(230,230,230),WARNABINGKAI=new Color(255,200,0);
+    private static final Font HURUFINFO=new Font("Tahoma",Font.PLAIN,12);
+    private final javax.swing.ImageIcon ikoncine=new javax.swing.ImageIcon(getClass().getResource("/picture/dicom-cine.png")),ikonstop=new javax.swing.ImageIcon(getClass().getResource("/picture/dicom-cinestop.png"));
     private final ApiOrthanc orthanc=new ApiOrthanc();
     private final validasi Valid=new validasi();
     private final ObjectMapper mapper=new ObjectMapper();
@@ -80,8 +85,8 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
     private String urlorthanc="",seriesid="",studyid="",namapasien="",idpasien="",tgllahir="",jk="",tglstudy="",modalitas="",deskripsi="";
     private int mode=GESER,jumlah=0,i=0;
     private long jamakses=0,memori=0;
-    private boolean ceksukses=false,berubah=false,wlmanual=false,invert=false;
-    private double wcglobal=0,wwglobal=0;
+    private volatile boolean ceksukses=false,menyimpan=false,berubah=false;
+    private boolean invert=false;
     private int[] indeksgambar=new int[0],indeksframe=new int[0];
     private Viewport[] viewport=new Viewport[0];
     private Viewport aktif;
@@ -965,6 +970,12 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         invert=false;
         for(Gambar gb:daftar){
             gb.wlDefault();
+            if(!gb.gagal.equals("")){
+                gb.gagal="";
+                for(int f=0;f<gb.frames;f++){
+                    gb.dimuat[f]=false;
+                }
+            }
         }
         CmbPreset.setSelectedIndex(0);
         for(Viewport v:viewport){
@@ -997,7 +1008,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         }else if(jumlah>1){
             cine.setDelay(1000/Integer.parseInt(CmbFps.getSelectedItem().toString().replace(" fps","")));
             cine.start();
-            BtnCine.setIcon(new javax.swing.ImageIcon(getClass().getResource("/picture/dicom-cinestop.png")));
+            BtnCine.setIcon(ikonstop);
             BtnCine.setText("Stop");
             BtnCine.setToolTipText("Stop Cine");
         }
@@ -1042,6 +1053,10 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
     }//GEN-LAST:event_BtnSimpanActionPerformed
 
     private void BtnKeluarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnKeluarActionPerformed
+        if(menyimpan){
+            JOptionPane.showMessageDialog(null,"Penyimpanan ke Orthanc masih berjalan, tunggu sampai selesai..!!");
+            return;
+        }
         if(adaEdit()){
             if(JOptionPane.showConfirmDialog(null,"Ada perubahan yang belum disimpan ke Orthanc. Tetap keluar?","Konfirmasi",JOptionPane.YES_NO_OPTION)!=JOptionPane.YES_OPTION){
                 return;
@@ -1366,35 +1381,80 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
             JOptionPane.showMessageDialog(null,"Masih ada perubahan gambar yang belum disimpan. Simpan atau reset dulu gambarnya..!!");
         }else{
             final String uidseries=awal.path("SeriesInstanceUID").asText();
-            final StringBuilder study=new StringBuilder();
-            final StringBuilder series=new StringBuilder();
-            tambahGanti(study,"PatientName",awal,TNama.getText().trim());
-            tambahGanti(study,"PatientID",awal,TPatientID.getText().trim());
-            tambahGanti(study,"PatientBirthDate",awal,TTglLahir.getText().trim());
-            tambahGanti(study,"PatientSex",awal,(awal.path("PatientSex").asText().equals("")&&CmbJk.getSelectedItem().toString().equals("O"))?"":CmbJk.getSelectedItem().toString());
+            final String idlama=awal.path("PatientID").asText();
+            final String idbaru=TPatientID.getText().trim();
+            final ObjectNode pasien=mapper.createObjectNode();
+            final ObjectNode study=mapper.createObjectNode();
+            final ObjectNode series=mapper.createObjectNode();
+            tambahGanti(pasien,"PatientName",awal,TNama.getText().trim());
+            tambahGanti(pasien,"PatientBirthDate",awal,TTglLahir.getText().trim());
+            tambahGanti(pasien,"PatientSex",awal,(awal.path("PatientSex").asText().equals("")&&CmbJk.getSelectedItem().toString().equals("O"))?"":CmbJk.getSelectedItem().toString());
             tambahGanti(study,"AccessionNumber",awal,TACSN.getText().trim());
             tambahGanti(study,"StudyDescription",awal,TDeskStudy.getText().trim());
             tambahGanti(study,"ReferringPhysicianName",awal,TPerujuk.getText().trim());
             tambahGanti(study,"InstitutionName",awal,TInstitusi.getText().trim());
             tambahGanti(series,"SeriesDescription",awal,TDeskSeries.getText().trim());
             tambahGanti(series,"BodyPartExamined",awal,TBodyPart.getText().trim());
-            if(study.length()==0&&series.length()==0){
+            if(idbaru.equals(idlama)&&pasien.size()==0&&study.size()==0&&series.size()==0){
                 JOptionPane.showMessageDialog(null,"Tidak ada tag yang diubah..!!");
-                return;
-            }
-            if(JOptionPane.showConfirmDialog(null,"Tag yang diubah akan menggantikan data lama di Orthanc untuk seluruh "+(study.length()>0?"study":"series")+" ini. Lanjutkan?","Konfirmasi",JOptionPane.YES_NO_OPTION)!=JOptionPane.YES_OPTION){
                 return;
             }
             WindowTag.dispose();
             runBackground(() ->{
+                menyimpan=true;
                 try {
-                    if(series.length()>0){
-                        tampilStatus("Mengubah tag series...");
-                        http("POST","/series/"+seriesid+"/modify",("{\"Replace\":{"+series+"},\"Keep\":[\"SeriesInstanceUID\"],\"KeepSource\":false,\"Force\":true}").getBytes(StandardCharsets.UTF_8),"application/json");
+                    String pesan;
+                    boolean ubahpasien=false;
+                    String idpasienorthanc=mapper.readTree(http("GET","/studies/"+studyid,null,null)).path("ParentPatient").asText();
+                    if(!idbaru.equals(idlama)){
+                        //Patient ID baru yang sudah ada di Orthanc: study dipindah ke pasien itu dan data pasien wajib sama dengan data pasien tersebut
+                        ObjectNode cari=mapper.createObjectNode();
+                        cari.put("Level","Patient");
+                        cari.put("Expand",true);
+                        cari.putObject("Query").put("PatientID",idbaru);
+                        JsonNode tujuan=null;
+                        for(JsonNode list:mapper.readTree(http("POST","/tools/find",mapper.writeValueAsBytes(cari),"application/json"))){
+                            if(list.path("MainDicomTags").path("PatientID").asText().equals(idbaru)){
+                                tujuan=list.path("MainDicomTags");
+                            }
+                        }
+                        study.put("PatientID",idbaru);
+                        if(tujuan!=null){
+                            study.put("PatientName",tujuan.path("PatientName").asText());
+                            study.put("PatientBirthDate",tujuan.path("PatientBirthDate").asText());
+                            study.put("PatientSex",tujuan.path("PatientSex").asText());
+                            pesan="Patient ID "+idbaru+" sudah ada di Orthanc atas nama "+tujuan.path("PatientName").asText().replace("^"," ")+".\nStudy ini akan dipindah ke pasien tersebut, nama, tgl.lahir dan J.K. mengikuti data pasien itu.\nLanjutkan?";
+                        }else{
+                            study.put("PatientName",TNama.getText().trim());
+                            study.put("PatientBirthDate",TTglLahir.getText().trim());
+                            study.put("PatientSex",CmbJk.getSelectedItem().toString());
+                            pesan="Study ini akan dipindah ke Patient ID baru "+idbaru+".\nLanjutkan?";
+                        }
+                    }else if(pasien.size()>0&&mapper.readTree(http("GET","/patients/"+idpasienorthanc,null,null)).path("Studies").size()>1){
+                        //pasien punya beberapa study, data pasien hanya bisa diganti di level pasien
+                        ubahpasien=true;
+                        pesan="Pasien ini punya beberapa study di Orthanc.\nPerubahan nama, tgl.lahir dan J.K. akan diterapkan ke seluruh study pasien ini.\nLanjutkan?";
+                    }else{
+                        study.setAll(pasien);
+                        pesan="Tag yang diubah akan menggantikan data lama di Orthanc untuk "+(study.size()>0?"seluruh study":"series")+" ini.\nLanjutkan?";
                     }
-                    if(study.length()>0){
+                    final String tanya=pesan;
+                    final int[] jawab={JOptionPane.NO_OPTION};
+                    SwingUtilities.invokeAndWait(() -> jawab[0]=JOptionPane.showConfirmDialog(null,tanya,"Konfirmasi",JOptionPane.YES_NO_OPTION));
+                    if(jawab[0]!=JOptionPane.YES_OPTION){
+                        return;
+                    }
+                    if(series.size()>0){
+                        tampilStatus("Mengubah tag series...");
+                        http("POST","/series/"+seriesid+"/modify",perintahModify(series,"SeriesInstanceUID"),"application/json");
+                    }
+                    if(ubahpasien){
+                        tampilStatus("Mengubah data pasien...");
+                        http("POST","/patients/"+idpasienorthanc+"/modify",perintahModify(pasien,"StudyInstanceUID","SeriesInstanceUID"),"application/json");
+                    }
+                    if(study.size()>0){
                         tampilStatus("Mengubah tag study...");
-                        http("POST","/studies/"+studyid+"/modify",("{\"Replace\":{"+study+"},\"Keep\":[\"StudyInstanceUID\",\"SeriesInstanceUID\"],\"KeepSource\":false,\"Force\":true}").getBytes(StandardCharsets.UTF_8),"application/json");
+                        http("POST","/studies/"+studyid+"/modify",perintahModify(study,"StudyInstanceUID","SeriesInstanceUID"),"application/json");
                     }
                     root=mapper.readTree(http("POST","/tools/lookup",uidseries.getBytes(StandardCharsets.UTF_8),"text/plain"));
                     for(JsonNode list:root){
@@ -1408,18 +1468,29 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 } catch (Exception e) {
                     System.out.println("Notif : "+e);
                     SwingUtilities.invokeLater(() -> JOptionPane.showMessageDialog(null,"Gagal mengubah tag di Orthanc..!!\n"+e.getMessage()));
+                } finally {
+                    menyimpan=false;
                 }
             });
         }
     }
 
-    private void tambahGanti(StringBuilder sb,String nama,JsonNode awal,String nilai){
+    private void tambahGanti(ObjectNode ganti,String nama,JsonNode awal,String nilai){
         if(!awal.path(nama).asText().equals(nilai)){
-            if(sb.length()>0){
-                sb.append(",");
-            }
-            sb.append("\"").append(nama).append("\":\"").append(nilai.replace("\\","\\\\").replace("\"","\\\"")).append("\"");
+            ganti.put(nama,nilai);
         }
+    }
+
+    private byte[] perintahModify(ObjectNode ganti,String... pertahankan) throws Exception{
+        ObjectNode perintah=mapper.createObjectNode();
+        perintah.set("Replace",ganti);
+        ArrayNode tetap=perintah.putArray("Keep");
+        for(String uid:pertahankan){
+            tetap.add(uid);
+        }
+        perintah.put("KeepSource",false);
+        perintah.put("Force",true);
+        return mapper.writeValueAsBytes(perintah);
     }
 
     private boolean adaEdit(){
@@ -1486,7 +1557,14 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         for(Gambar g:pilih){
             salinan.add(new Salinan(g,tanam));
         }
-        runBackground(() ->kirim(salinan));
+        runBackground(() ->{
+            menyimpan=true;
+            try {
+                kirim(salinan);
+            } finally {
+                menyimpan=false;
+            }
+        });
     }
 
     private void kirim(ArrayList<Salinan> salinan){
@@ -1496,6 +1574,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
             Salinan s=salinan.get(k);
             try {
                 tampilStatus("Menyimpan gambar "+(k+1)+" dari "+salinan.size()+"...");
+                s.lengkapi();
                 if(s.spp==1&&s.bitsallocated>16){
                     throw new Exception("BitsAllocated "+s.bitsallocated+" belum didukung");
                 }
@@ -1515,6 +1594,9 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                             d=transformasi(d,ukuran,op);
                         }
                     }
+                    if(d.length==0||d.length!=s.rowse*s.colse){
+                        throw new Exception("Ukuran gambar tidak sesuai, gambar lama tidak dihapus");
+                    }
                     if(s.tanam&&s.anotasi[f]!=null&&s.anotasi[f].size()>0){
                         d=d.clone();
                         tanamAnotasi(s,f,d);
@@ -1532,8 +1614,13 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 JsonNode r=mapper.readTree(http("POST","/instances",hasil,"application/dicom"));
                 hasil=null;
                 if(r.path("Status").asText().equals("Success")&&!r.path("ID").asText().equals(s.id)){
-                    http("DELETE","/instances/"+s.id,null,null);
                     sukses++;
+                    try {
+                        http("DELETE","/instances/"+s.id,null,null);
+                    } catch (Exception e) {
+                        System.out.println("Notif : "+e);
+                        gagal=gagal+"\n- Instance baru tersimpan, tetapi instance lama "+s.id+" gagal dihapus : "+e.getMessage();
+                    }
                 }else{
                     gagal=gagal+"\n- Instance "+s.id+" : "+r.path("Status").asText();
                 }
@@ -1746,7 +1833,9 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         for(int f=0;f<g.frames;f++){
             if(g.data[f]!=null){
                 int[] uk={g.colse,g.rowse};
+                memori=memori-g.data[f].length;
                 g.data[f]=transformasi(g.data[f],uk,op2);
+                memori=memori+g.data[f].length;
             }
             if(g.anotasi[f]!=null){
                 for(Anotasi a:g.anotasi[f]){
@@ -1882,7 +1971,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
     private void hentikanCine(){
         if(cine.isRunning()){
             cine.stop();
-            BtnCine.setIcon(new javax.swing.ImageIcon(getClass().getResource("/picture/dicom-cine.png")));
+            BtnCine.setIcon(ikoncine);
             BtnCine.setText("Cine");
             BtnCine.setToolTipText("Cine : putar/stop gambar berurutan");
         }
@@ -1891,7 +1980,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
     private void setMode(int m,widget.Button tombol){
         mode=m;
         for(widget.Button b:new widget.Button[]{BtnPilih,BtnGeser,BtnZoom,BtnWL,BtnKaca,BtnProbe,BtnGaris,BtnSudut,BtnCobb,BtnKotak,BtnElips,BtnKalibrasi,BtnTeks,BtnPanah,BtnPenanda,BtnCrop}){
-            b.setGlassColor(b==tombol?new Color(150,200,245):new Color(240,245,240));
+            b.setGlassColor(b==tombol?WARNAAKTIF:WARNATOMBOL);
             b.repaint();
         }
         for(Viewport v:viewport){
@@ -2070,12 +2159,14 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         g.bitsstored=(int)angka(t.path("BitsStored").asText(),g.bitsallocated);
         g.pixelrep=(int)angka(t.path("PixelRepresentation").asText(),0);
         g.photometric=t.path("PhotometricInterpretation").asText().trim();
+        if(g.photometric.startsWith("PALETTE")){
+            g.spp=3;
+        }
         g.slope=angka(t.path("RescaleSlope").asText(),1);
         g.intercept=angka(t.path("RescaleIntercept").asText(),0);
         if(g.slope==0){
             g.slope=1;
         }
-        g.sopclass=t.path("SOPClassUID").asText();
         g.modalitas=t.path("Modality").asText();
         g.uid=t.path("SOPInstanceUID").asText();
         double[] ps=angkaDaftar(t.path("PixelSpacing").asText());
@@ -2153,6 +2244,10 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
             int[] d=new int[n];
             boolean le=!descr.startsWith(">");
             String tipe=descr.substring(1);
+            boolean bertanda=tipe.startsWith("i"),pecahan=tipe.equals("f4");
+            if(c!=g.spp||(c==3&&!tipe.equals("u1"))){
+                throw new Exception("Format warna "+g.photometric+" "+descr+" belum didukung");
+            }
             if(c==3){
                 for(int k=0;k<n;k++){
                     d[k]=((b[p]&255)<<16)|((b[p+1]&255)<<8)|(b[p+2]&255);
@@ -2160,18 +2255,18 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 }
             }else if(tipe.equals("u1")||tipe.equals("i1")){
                 for(int k=0;k<n;k++){
-                    d[k]=tipe.equals("u1")?(b[p+k]&255):b[p+k];
+                    d[k]=bertanda?b[p+k]:(b[p+k]&255);
                 }
             }else if(tipe.equals("u2")||tipe.equals("i2")){
                 for(int k=0;k<n;k++){
                     int v=le?((b[p]&255)|((b[p+1]&255)<<8)):(((b[p]&255)<<8)|(b[p+1]&255));
-                    d[k]=tipe.equals("i2")?(short)v:v;
+                    d[k]=bertanda?(short)v:v;
                     p=p+2;
                 }
             }else if(tipe.equals("u4")||tipe.equals("i4")||tipe.equals("f4")){
                 for(int k=0;k<n;k++){
                     int v=le?((b[p]&255)|((b[p+1]&255)<<8)|((b[p+2]&255)<<16)|((b[p+3]&255)<<24)):(((b[p]&255)<<24)|((b[p+1]&255)<<16)|((b[p+2]&255)<<8)|(b[p+3]&255));
-                    d[k]=tipe.equals("f4")?Math.round(Float.intBitsToFloat(v)):v;
+                    d[k]=pecahan?Math.round(Float.intBitsToFloat(v)):v;
                     p=p+4;
                 }
             }else{
@@ -2212,26 +2307,29 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
             ((HttpsURLConnection)con).setSSLSocketFactory(sslcontext.getSocketFactory());
             ((HttpsURLConnection)con).setHostnameVerifier((h,s) -> true);
         }
-        con.setRequestMethod(metode);
-        con.setRequestProperty("Authorization","Basic "+orthanc.Auth());
-        con.setConnectTimeout(15000);
-        con.setReadTimeout(600000);
-        if(isi!=null){
-            con.setDoOutput(true);
-            con.setRequestProperty("Content-Type",tipe);
-            con.setFixedLengthStreamingMode(isi.length);
-            try (OutputStream os=con.getOutputStream()) {
-                os.write(isi);
-            }
-        }
-        int kode=con.getResponseCode();
+        int kode;
         ByteArrayOutputStream bo=new ByteArrayOutputStream();
-        try (InputStream is=kode<400?con.getInputStream():con.getErrorStream()) {
-            if(is!=null){
-                byte[] buf=new byte[65536];
-                int n;
-                while((n=is.read(buf))>0){
-                    bo.write(buf,0,n);
+        try {
+            con.setRequestMethod(metode);
+            con.setRequestProperty("Authorization","Basic "+orthanc.Auth());
+            con.setConnectTimeout(15000);
+            con.setReadTimeout(600000);
+            if(isi!=null){
+                con.setDoOutput(true);
+                con.setRequestProperty("Content-Type",tipe);
+                con.setFixedLengthStreamingMode(isi.length);
+                try (OutputStream os=con.getOutputStream()) {
+                    os.write(isi);
+                }
+            }
+            kode=con.getResponseCode();
+            try (InputStream is=kode<400?con.getInputStream():con.getErrorStream()) {
+                if(is!=null){
+                    byte[] buf=new byte[65536];
+                    int n;
+                    while((n=is.read(buf))>0){
+                        bo.write(buf,0,n);
+                    }
                 }
             }
         } finally {
@@ -2555,7 +2653,10 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
 
     private static final class Anotasi {
         int jenis;
-        double[] x,y;
+        double[] x,y,xlabel,ylabel;
+        double barislabel,kolomlabel;
+        int[] datalabel;
+        String[] label;
         String teks="";
 
         Anotasi(int jenis,int titik){
@@ -2570,15 +2671,6 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
             a.y=y.clone();
             a.teks=teks;
             return a;
-        }
-    }
-
-    private static int jumlahTitik(int jenis){
-        switch (jenis) {
-            case SUDUT: return 3;
-            case COBB: return 4;
-            case TEKS: case PENANDA: case PROBE: return 1;
-            default: return 2;
         }
     }
 
@@ -2631,6 +2723,9 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
             }
             case KOTAK:
             case ELIPS:{
+                if(a.label!=null&&a.datalabel==d&&a.barislabel==u.baris&&a.kolomlabel==u.kolom&&java.util.Arrays.equals(a.x,a.xlabel)&&java.util.Arrays.equals(a.y,a.ylabel)){
+                    return a.label;
+                }
                 double x0=Math.min(a.x[0],a.x[1]),x1=Math.max(a.x[0],a.x[1]),y0=Math.min(a.y[0],a.y[1]),y1=Math.max(a.y[0],a.y[1]);
                 double cx=(x0+x1)/2,cy=(y0+y1)/2,rx=(x1-x0)/2,ry=(y1-y0)/2;
                 int n=0;
@@ -2653,8 +2748,14 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                         }
                     }
                 }
+                a.datalabel=d;
+                a.barislabel=u.baris;
+                a.kolomlabel=u.kolom;
+                a.xlabel=a.x.clone();
+                a.ylabel=a.y.clone();
                 if(n==0){
-                    return new String[]{"ROI kosong"};
+                    a.label=new String[]{"ROI kosong"};
+                    return a.label;
                 }
                 double rata=jml/n,sd=Math.sqrt(Math.max(0,jml2/n-rata*rata));
                 String luas;
@@ -2664,7 +2765,8 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 }else{
                     luas="Luas "+n+" px²";
                 }
-                return new String[]{String.format(Locale.US,"Rata2 %.1f%s  SD %.1f",rata,satuanNilai(u),sd),String.format(Locale.US,"Min %.0f  Maks %.0f",mn,mx),luas};
+                a.label=new String[]{String.format(Locale.US,"Rata2 %.1f%s  SD %.1f",rata,satuanNilai(u),sd),String.format(Locale.US,"Min %.0f  Maks %.0f",mn,mx),luas};
+                return a.label;
             }
             case PROBE:{
                 double v=nilaiModalitas(u,d,w,h,a.x[0],a.y[0]);
@@ -2683,7 +2785,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         for(int k=0;k<p.length;k++){
             p[k]=at.transform(new Point2D.Double(a.x[k],a.y[k]),null);
         }
-        Color warna=terpilih?new Color(255,90,40):(a.jenis==KOTAK||a.jenis==ELIPS?new Color(0,230,255):new Color(255,220,0));
+        Color warna=terpilih?WARNAPILIH:(a.jenis==KOTAK||a.jenis==ELIPS?WARNAROI:WARNAGARIS);
         java.util.ArrayList<Shape> bentuk=new java.util.ArrayList<>();
         switch (a.jenis) {
             case GARIS:
@@ -2731,7 +2833,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 break;
         }
         g2.setStroke(new BasicStroke(tebal*2.5f,BasicStroke.CAP_ROUND,BasicStroke.JOIN_ROUND));
-        g2.setColor(new Color(0,0,0,170));
+        g2.setColor(WARNABAYANG);
         for(Shape s:bentuk){
             g2.draw(s);
         }
@@ -2803,7 +2905,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
     /* ======================= data gambar ======================= */
 
     private final class Gambar {
-        String id="",photometric="MONOCHROME2",sopclass="",modalitas="",uid="",gagal="";
+        String id="",photometric="MONOCHROME2",modalitas="",uid="",gagal="";
         double nomor=0,slope=1,intercept=0,wc=0,ww=1,wcawal=0,wwawal=1;
         int rows=0,cols=0,rowse=0,colse=0,frames=1,spp=1,bitsallocated=16,bitsstored=16,pixelrep=0,minrep=0,maxrep=65535,versi=0;
         boolean meta=false,metabg=false,punyawl=false,wlubah=false,kalibrasi=false;
@@ -2877,31 +2979,26 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
 
     private final class Salinan {
         final Gambar g;
-        final String id,uidlama,photometric;
-        final int frames,spp,bitsallocated,rowse,colse,minrep,maxrep,rows,cols;
-        final double slope,intercept,wc,ww;
-        final boolean tanam,kalibrasi,wlubah,punyaanotasi;
+        final String id;
+        String uidlama,photometric;
+        int spp,bitsallocated,rowse,colse,minrep,maxrep,rows,cols;
+        double slope,intercept;
+        final int frames;
+        final double wc,ww;
+        final boolean tanam,kalibrasi,wlubah,punyaanotasi,meta;
         final int[][] data;
         final ArrayList<int[]> ops;
         final ArrayList<Anotasi>[] anotasi;
-        final Ukur ukur;
+        Ukur ukur;
 
         Salinan(Gambar g,boolean tanam){
             this.g=g;
             id=g.id;
-            uidlama=g.uid;
-            photometric=g.photometric;
+            meta=g.meta;
             frames=g.frames;
-            spp=g.spp;
-            bitsallocated=g.bitsallocated;
+            salinMeta();
             rowse=g.rowse;
             colse=g.colse;
-            rows=g.rows;
-            cols=g.cols;
-            minrep=g.minrep;
-            maxrep=g.maxrep;
-            slope=g.slope;
-            intercept=g.intercept;
             wc=g.wc;
             ww=g.ww;
             this.tanam=tanam;
@@ -2919,7 +3016,32 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                     }
                 }
             }
+        }
+
+        private void salinMeta(){
+            uidlama=g.uid;
+            photometric=g.photometric;
+            spp=g.spp;
+            bitsallocated=g.bitsallocated;
+            rows=g.rows;
+            cols=g.cols;
+            minrep=g.minrep;
+            maxrep=g.maxrep;
+            slope=g.slope;
+            intercept=g.intercept;
             ukur=g.ukur.salin();
+        }
+
+        //gambar yang belum pernah dibuka belum punya ukuran, ambil dulu dari Orthanc sebelum disimpan
+        void lengkapi() throws Exception{
+            if(!meta){
+                if(!g.metabg){
+                    bacaMeta(g);
+                }
+                salinMeta();
+                rowse=rows;
+                colse=cols;
+            }
         }
 
         double[] spasiBaru(){
@@ -3472,7 +3594,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 gk.setRenderingHint(RenderingHints.KEY_INTERPOLATION,RenderingHints.VALUE_INTERPOLATION_NEAREST_NEIGHBOR);
                 gk.drawImage(cache,ak,null);
                 gk.dispose();
-                g2.setColor(new Color(255,220,0));
+                g2.setColor(WARNAGARIS);
                 g2.setStroke(new BasicStroke(2f));
                 g2.draw(klip);
             }
@@ -3486,7 +3608,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
                 }
             }
             if(viewport.length>1&&aktif==this){
-                g2.setColor(new Color(255,200,0));
+                g2.setColor(WARNABINGKAI);
                 g2.setStroke(new BasicStroke(2f));
                 g2.drawRect(1,1,getWidth()-3,getHeight()-3);
             }
@@ -3494,7 +3616,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         }
 
         void pasangInfo(Graphics2D g2,Gambar g,int f){
-            g2.setFont(new Font("Tahoma",Font.PLAIN,12));
+            g2.setFont(HURUFINFO);
             int tinggi=g2.getFontMetrics().getHeight();
             tulisInfo(g2,namapasien,8,tinggi);
             tulisInfo(g2,idpasien+(jk.equals("")?"":"  "+jk)+(tgllahir.equals("")?"":"  "+tgllahir),8,tinggi*2);
@@ -3511,7 +3633,7 @@ public class OrthancDICOMEditor extends javax.swing.JDialog {
         void tulisInfo(Graphics2D g2,String t,int x,int y){
             g2.setColor(Color.BLACK);
             g2.drawString(t,x+1,y+1);
-            g2.setColor(new Color(230,230,230));
+            g2.setColor(WARNAINFO);
             g2.drawString(t,x,y);
         }
 
